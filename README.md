@@ -8,7 +8,14 @@ An open directory of research opportunities, resources, and reproducible AI-assi
 
 ## 开始使用
 
-直接打开 `index.html` 即可离线浏览。网站不要求登录、不需要 API Key、不会发送用户查询。按身份和资源类型筛选，搜索名称、金额、资格与地区，可导出筛选后的 CSV。
+```bash
+git clone https://github.com/AIPMAndy/FreeAcademia.git
+cd FreeAcademia
+python tools/build.py
+python tools/validate.py
+```
+
+构建与数据校验仅需 Python 3 标准库；直接打开 `index.html` 即可离线浏览。教学实验的独立依赖及运行指令见 [实验说明](examples/README.md)。网站不要求登录、不需要 API Key、不会发送用户查询。按身份和资源类型筛选，搜索名称、金额、资格与地区，可导出筛选后的 CSV（没有匹配结果时禁用导出）。
 
 - **30 条**初始机会与工具，包含 AI 使用权益、云额度、科研资助、文献、数据及开放科研平台。
 - [7 天科研入门](docs/RESEARCH_PLAYBOOK.md)：从研究问题到公开可复现材料。
@@ -32,8 +39,12 @@ AI 降低文献梳理、编码、数据分析和部分计算实验的执行成�
 3. 等 GitHub 完成实际部署后，以 Pages 设置页面显示的真实网址为准。
 4. 更新 `tools/build.py` 的条目及核对日期，然后运行 `python tools/build.py`，同步生成 JSON、CSV、Markdown 及网页。`python tools/validate.py` 验证文件与数据一致性。
 
-所有第三方权益是信息索引，不代表与相关机构存在合作、授权或担保。禁止假身份、买卖账号、伪造论文或捏造结果。许可证仅覆盖本项目原创代码和文档，不覆盖链接中的第三方内容或数据。
+所有第三方权益是信息索引，不代表与相关机构存在合作、授权或担保。禁止假身份、买卖账号、伪造论文或捏造结果。[MIT 许可证](LICENSE) 仅覆盖本项目原创代码和文档，不覆盖链接中的第三方内容或数据。
 
 ## 参与贡献
 
 参见 [CONTRIBUTING.md](CONTRIBUTING.md)。优先收录有官方出处、明确资格、实际价值、可核查入口的项目，保留过期与待核状态。欢迎贡献开放的复现实验及对已有条目的纠错。
+
+## 作者与联系
+
+AI 酋长 Andy / 星觉科技 · 微信 `AIPMAndy` · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · [咨询与服务](https://metaver.vip/services)。服务不包含保证科研资助、身份认证或论文发表。

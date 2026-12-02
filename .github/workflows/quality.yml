@@ -1,0 +1,91 @@
+name: Research directory quality
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/build.py && python tools/validate.py && git diff --exit-code
+      - run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Check real user tasks and CSV contents
+        run: |
+          python - <<'PY'
+          import csv, functools, http.server, json, pathlib, threading
+          from playwright.sync_api import sync_playwright, expect
+          data = json.loads(pathlib.Path('data/opportunities.json').read_text())
+          handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory='.')
+          with http.server.ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
+              thread = threading.Thread(target=server.serve_forever, daemon=True)
+              thread.start()
+              url = f'http://127.0.0.1:{server.server_port}/'
+              try:
+                  with sync_playwright() as p:
+                      browser = p.chromium.launch()
+                      for width in (360, 390, 1280):
+                          context = browser.new_context(viewport={'width': width, 'height': 900},
+                                                        reduced_motion='reduce', accept_downloads=True)
+                          page = context.new_page()
+                          errors = []
+                          page.on('pageerror', lambda e: errors.append(str(e)))
+                          assert page.goto(url).status == 200
+                          cards = page.locator('#cards .resource')
+                          search = page.locator('#query')
+                          export = page.locator('#export')
+                          expect(cards).to_have_count(len(data))
+                          expect(export).to_be_enabled()
+                          search.focus()
+                          expect(search).to_be_focused()
+                          search.press('Tab')
+                          expect(page.locator('#audience')).to_be_focused()
+                          page.locator('#audience').select_option('独立可用')
+                          independent = [x for x in data if x['audience'] == '独立可用']
+                          expect(cards).to_have_count(len(independent))
+                          page.locator('#category').select_option(independent[0]['category'])
+                          subset = [x for x in independent if x['category'] == independent[0]['category']]
+                          expect(cards).to_have_count(len(subset))
+                          with page.expect_download() as event:
+                              export.click()
+                          with open(event.value.path(), encoding='utf-8-sig', newline='') as f:
+                              assert list(csv.DictReader(f)) == subset
+                          search.fill('no-match-88273')
+                          expect(cards).to_have_count(0)
+                          expect(export).to_be_disabled()
+                          expect(page.locator('#results')).to_contain_text('显示 0')
+                          search.fill('')
+                          page.locator('#audience').select_option('')
+                          page.locator('#category').select_option('')
+                          expect(cards).to_have_count(len(data))
+                          summary = cards.first.locator('summary')
+                          summary.focus()
+                          summary.press('Enter')
+                          assert cards.first.locator('details').evaluate('(el) => el.open')
+                          assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                          assert page.evaluate("getComputedStyle(document.documentElement).scrollBehavior === 'auto'")
+                          assert not errors, errors
+                          context.close()
+                          print(f'PASS {width}px: filters, CSV exact rows, empty-state, keyboard, reduced motion, overflow')
+                      context = browser.new_context(java_script_enabled=False)
+                      page = context.new_page()
+                      page.goto(url)
+                      expect(page.locator('noscript a')).to_have_count(2)
+                      assert page.request.get(url + 'data/opportunities.csv').ok
+                      assert page.request.get(url + 'docs/OPPORTUNITIES.md').ok
+                      context.close()
+                      browser.close()
+                      print('PASS: no-JS fallback files')
+              finally:
+                  server.shutdown()
+                  thread.join()
+          PY
