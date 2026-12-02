@@ -27,7 +27,7 @@ AI 降低文献梳理、编码、数据分析和部分计算实验的执行成�
 
 ## 部署与维护
 
-1. 创建公开 GitHub 仓库，上传本目录全部文件。
+1. 本项目公开仓库：[AIPMAndy/FreeAcademia](https://github.com/AIPMAndy/FreeAcademia)。
 2. Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/ (root)` → Save。
 3. 等 GitHub 完成实际部署后，以 Pages 设置页面显示的真实网址为准。
 4. 更新 `tools/build.py` 的条目及核对日期，然后运行 `python tools/build.py`，同步生成 JSON、CSV、Markdown 及网页。`python tools/validate.py` 验证文件与数据一致性。

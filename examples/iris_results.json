@@ -1,0 +1,47 @@
+{
+  "dataset": "sklearn.datasets.load_iris",
+  "source": "https://archive.ics.uci.edu/dataset/53/iris",
+  "samples": 150,
+  "features": 4,
+  "classes": 3,
+  "python": "3.13.5",
+  "scikit_learn": "1.8.0",
+  "numpy": "2.3.5",
+  "metric": "accuracy",
+  "protocol": "5-fold stratified CV, shuffle=True, random_state=42; no tuning; scaling fitted within train folds",
+  "models": {
+    "majority_baseline": {
+      "fold_accuracy": [
+        0.333333,
+        0.333333,
+        0.333333,
+        0.333333,
+        0.333333
+      ],
+      "mean_accuracy": 0.333333,
+      "fold_sd": 0.0
+    },
+    "logistic_regression": {
+      "fold_accuracy": [
+        1.0,
+        0.966667,
+        0.9,
+        1.0,
+        0.9
+      ],
+      "mean_accuracy": 0.953333,
+      "fold_sd": 0.050553
+    },
+    "knn_5": {
+      "fold_accuracy": [
+        1.0,
+        0.966667,
+        0.933333,
+        1.0,
+        0.966667
+      ],
+      "mean_accuracy": 0.973333,
+      "fold_sd": 0.027889
+    }
+  }
+}
