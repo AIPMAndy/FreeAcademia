@@ -4,7 +4,7 @@
 
 An open directory of research opportunities, resources, and reproducible AI-assisted research workflows.
 
-[品牌官网 · AI 酋长 / 星觉](https://metaver.vip/) · [机会目录](docs/OPPORTUNITIES.md) · [科研手册](docs/RESEARCH_PLAYBOOK.md) · [English overview](README.en.md)
+[在线目录](https://aipmandy.github.io/FreeAcademia/) · [品牌官网 · AI 酋长 / 星觉](https://metaver.vip/) · [机会目录](docs/OPPORTUNITIES.md) · [科研手册](docs/RESEARCH_PLAYBOOK.md) · [English overview](README.en.md)
 
 ## 开始使用
 

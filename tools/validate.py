@@ -20,3 +20,14 @@ for link in re.findall(r'href="([^"#]+)"',html):
 assert (root/'examples/iris_results.json').is_file()
 print('PASS: JSON/CSV/HTML一致；唯一ID；必填字段；本地链接；实验结果文件')
 print(f"Records: {len(d)} | Independent route: {sum(x['audience']=='独立可用' for x in d)}")
+
+# Discovery metadata and brand checks; the repository homepage is the canonical Pages URL.
+from xml.etree import ElementTree as ET
+canonical = 'https://aipmandy.github.io/FreeAcademia/'
+assert html.count('<link rel="canonical" href="'+canonical+'">') == 1
+ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',html,re.S)[1])
+assert ld['@type']=='WebSite' and ld['url']==canonical and ld['creator']['name']=='AI 酋长 Andy'
+assert 'Sitemap: '+canonical+'sitemap.xml' in (root/'robots.txt').read_text()
+assert [e.text for e in ET.parse(root/'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]==[canonical]
+assert all(x in html for x in ('AIPMAndy','https://metaver.vip/','https://www.a6no1.cn/','https://metaver.vip/services'))
+print('PASS: canonical, JSON-LD, robots, sitemap, brand')
