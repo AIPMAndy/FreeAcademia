@@ -1,6 +1,6 @@
 # 全球学术机会目录
 
-首轮来源核对：2026-12-02。官方页面可访问不代表当前仍有名额。金额、地区、期限及资格必须申请前再次核对。
+最近新增或复核记录：2026-12-03（每条的核对日期见下方）。官方页面可访问不代表仍有名额。金额、地区、期限及资格必须申请前再次核对。
 
 ## FA-001 · Google Antigravity Science
 - 类别：AI 权益｜身份：科研身份
@@ -10,6 +10,7 @@
 - 地区：以申请表为准
 - 下一步：查看官方申请表；准备研究问题、验证方案及真实身份信息。
 - 官方来源：https://antigravity.google/use-cases/science/
+- 核对日期：2026-12-02
 
 ## FA-002 · Anthropic 科学家订阅计划
 - 类别：AI 权益｜身份：科研身份
@@ -19,6 +20,7 @@
 - 地区：全球计划；地区和服务可用性需复核
 - 下一步：先核对研究领域及当前计划条款，不把优惠席位视为自动可领。
 - 官方来源：https://www.anthropic.com/news/expanding-support-for-scientists
+- 核对日期：2026-12-02
 
 ## FA-003 · Anthropic AI for Science
 - 类别：AI 权益｜身份：资格待核
@@ -28,6 +30,7 @@
 - 地区：以官方规则为准
 - 下一步：同时阅读公告 https://www.anthropic.com/news/ai-for-science-program ，确认当前申请入口和资格。
 - 官方来源：https://www.anthropic.com/ai-for-science-program-rules
+- 核对日期：2026-12-02
 
 ## FA-004 · OpenAI Researcher Access
 - 类别：AI 权益｜身份：科研身份
@@ -37,6 +40,7 @@
 - 地区：API 支持地区
 - 下一步：通过 https://openai.com/form/researcher-access-program/ 提交真实研究计划和预算。
 - 官方来源：https://help.openai.com/en/articles/10139500-researcher-access-program-faq
+- 核对日期：2026-12-02
 
 ## FA-005 · ChatGPT for Academic Researchers
 - 类别：AI 权益｜身份：科研身份
@@ -46,6 +50,7 @@
 - 地区：官方页面注明中国及香港除外
 - 下一步：查阅当前批次；确认席位、截止时间和地区。
 - 官方来源：https://openai.com/science/researcher-access/
+- 核对日期：2026-12-02
 
 ## FA-006 · Rosalind Academic Plan
 - 类别：AI 权益｜身份：科研身份
@@ -55,6 +60,7 @@
 - 地区：美国大学
 - 下一步：由真实实验室负责人申请；设置需付款卡，不含 API 额度。
 - 官方来源：https://openai.com/science/researcher-access/
+- 核对日期：2026-12-02
 
 ## FA-007 · Google Cloud Research Credits
 - 类别：云算力｜身份：科研身份
@@ -64,6 +70,7 @@
 - 地区：指定国家及地区；中国大陆未列出
 - 下一步：核对身份和地区，列出计算、存储、数据传输预算。
 - 官方来源：https://support.google.com/google-cloud-higher-ed/answer/10324705
+- 核对日期：2026-12-02
 
 ## FA-008 · AWS Cloud Credit for Research
 - 类别：云算力｜身份：科研身份
@@ -73,6 +80,7 @@
 - 地区：FAQ 目前排除大中华区
 - 下一步：核对研究范围、支持服务和地区；额度不等于现金，避免超额账单。
 - 官方来源：https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/
+- 核对日期：2026-12-02
 
 ## FA-009 · GitHub Student Developer Pack
 - 类别：教育权益｜身份：在读学生
@@ -82,6 +90,7 @@
 - 地区：以各合作产品地区为准
 - 下一步：提交真实在读证明；每项权益的有效期和限制单独核查。
 - 官方来源：https://education.github.com/pack
+- 核对日期：2026-12-02
 
 ## FA-010 · Experiment 科研众筹
 - 类别：科研资助｜身份：独立可用
@@ -91,6 +100,7 @@
 - 地区：收款资格及地区限制以平台为准
 - 下一步：阅读 https://experiment.com/guide/create ；准备预算、方法、AI 使用披露；众筹存在费用与失败风险。
 - 官方来源：https://experiment.com/faq
+- 核对日期：2026-12-02
 
 ## FA-011 · Experiment Research Challenges
 - 类别：科研资助｜身份：独立可用
@@ -100,6 +110,7 @@
 - 地区：按专项条款
 - 下一步：选择匹配课题；逐项核对当前状态、金额、支付和平台费。
 - 官方来源：https://experiment.com/grants
+- 核对日期：2026-12-02
 
 ## FA-012 · Experiment Living Thresholds – Oceans
 - 类别：科研资助｜身份：独立可用
@@ -109,6 +120,7 @@
 - 地区：可从美国合法收款并满足 PayPal 等限制
 - 下一步：核对截止日期、主题和收款条件；优先现有数据研究。
 - 官方来源：https://experiment.com/programs/living-thresholds
+- 核对日期：2026-12-02
 
 ## FA-013 · Anthropic Fellows Program
 - 类别：科研协作｜身份：独立可用
@@ -118,6 +130,7 @@
 - 地区：工作地点、授权以当前岗位为准
 - 下一步：准备可复现实验、代码和研究陈述；核查当前是否开放。
 - 官方来源：https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/
+- 核对日期：2026-12-02
 
 ## FA-014 · NASA Citizen Science
 - 类别：科研协作｜身份：独立可用
@@ -127,6 +140,7 @@
 - 地区：许多项目国际开放；具体项目有约束
 - 下一步：从 Galaxy Zoo 等在线分类项目开始；遵循项目规则，不保证署名或报酬。
 - 官方来源：https://science.nasa.gov/citizen-science/
+- 核对日期：2026-12-02
 
 ## FA-015 · Zooniverse
 - 类别：科研协作｜身份：独立可用
@@ -136,6 +150,7 @@
 - 地区：全球在线
 - 下一步：选择感兴趣的项目，完成教程，记录个人贡献；署名和报酬非自动获得。
 - 官方来源：https://www.zooniverse.org/
+- 核对日期：2026-12-02
 
 ## FA-016 · Gemini for Science
 - 类别：AI 工具｜身份：独立可用
@@ -145,6 +160,7 @@
 - 地区：以产品条款为准
 - 下一步：从公开论文或非敏感数据开始；核对每个工具可用性与成本。
 - 官方来源：https://ai.google/gemini-for-science/
+- 核对日期：2026-12-02
 
 ## FA-017 · Antigravity Scientific Literature
 - 类别：AI 工具｜身份：独立可用
@@ -154,6 +170,7 @@
 - 地区：以产品条款为准
 - 下一步：安装 Scientific Literature 插件；先用少量开放论文核对提取结果和引用。
 - 官方来源：https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+- 核对日期：2026-12-02
 
 ## FA-018 · Google Colab
 - 类别：云算力｜身份：独立可用
@@ -163,6 +180,7 @@
 - 地区：服务可用地区
 - 下一步：先用 CPU 复现实验；不要把免费额度当作持续服务器。
 - 官方来源：https://research.google.com/colaboratory/faq.html
+- 核对日期：2026-12-02
 
 ## FA-019 · Kaggle Notebooks
 - 类别：云算力｜身份：独立可用
@@ -172,6 +190,7 @@
 - 地区：服务可用地区
 - 下一步：先用公开数据集，记录 notebook 版本与随机种子。
 - 官方来源：https://www.kaggle.com/docs/notebooks
+- 核对日期：2026-12-02
 
 ## FA-020 · Jupyter
 - 类别：研究工具｜身份：独立可用
@@ -181,6 +200,7 @@
 - 地区：无机构身份要求
 - 下一步：安装 JupyterLab，运行代码并记录环境和输出。
 - 官方来源：https://jupyter.org/
+- 核对日期：2026-12-02
 
 ## FA-021 · OpenAlex
 - 类别：文献检索｜身份：独立可用
@@ -190,6 +210,7 @@
 - 地区：无机构身份要求；访问遵循条款
 - 下一步：用关键词、年份及作者定位文献；不要把引文数当作证据质量。
 - 官方来源：https://openalex.org/transparency
+- 核对日期：2026-12-02
 
 ## FA-022 · Crossref REST API
 - 类别：文献检索｜身份：独立可用
@@ -199,6 +220,7 @@
 - 地区：无机构身份要求
 - 下一步：用 DOI 校验标题、作者和年份，再回到原文确认主张。
 - 官方来源：https://www.production.crossref.org/documentation/retrieve-metadata/rest-api/
+- 核对日期：2026-12-02
 
 ## FA-023 · PubMed
 - 类别：文献检索｜身份：独立可用
@@ -208,6 +230,7 @@
 - 地区：无机构身份要求
 - 下一步：使用 MeSH 和明确纳入标准；找到开放全文，不绕过付费墙。
 - 官方来源：https://pubmed.ncbi.nlm.nih.gov/
+- 核对日期：2026-12-02
 
 ## FA-024 · Zotero
 - 类别：研究工具｜身份：独立可用
@@ -217,6 +240,7 @@
 - 地区：无机构身份要求
 - 下一步：创建项目文献库、去重、标注原文页码并导出 BibTeX。
 - 官方来源：https://www.zotero.org/
+- 核对日期：2026-12-02
 
 ## FA-025 · ORCID
 - 类别：成果发布｜身份：独立可用
@@ -226,6 +250,7 @@
 - 地区：无机构身份要求
 - 下一步：注册 ORCID iD，真实填写研究成果和隶属关系。
 - 官方来源：https://info.orcid.org/researcher-faq/
+- 核对日期：2026-12-02
 
 ## FA-026 · OSF
 - 类别：成果发布｜身份：独立可用
@@ -235,6 +260,7 @@
 - 地区：无机构身份要求
 - 下一步：建项目，先记录研究设计，再公开适合分享的材料。
 - 官方来源：https://help.osf.io/article/342-getting-started-on-the-osf
+- 核对日期：2026-12-02
 
 ## FA-027 · Zenodo
 - 类别：成果发布｜身份：独立可用
@@ -244,6 +270,7 @@
 - 地区：无机构身份要求；以服务规则为准
 - 下一步：发布代码、报告、数据许可及版本；需要时先预留 DOI。
 - 官方来源：https://help.zenodo.org/docs/deposit/
+- 核对日期：2026-12-02
 
 ## FA-028 · arXiv
 - 类别：成果发布｜身份：资格待核
@@ -253,6 +280,7 @@
 - 地区：按学科及提交规则
 - 下一步：先检查学科范围及背书要求；不把预印本当成正式同行评审论文。
 - 官方来源：https://info.arxiv.org/help/endorsement.html
+- 核对日期：2026-12-02
 
 ## FA-029 · World Bank Open Data
 - 类别：开放数据｜身份：独立可用
@@ -262,6 +290,7 @@
 - 地区：全球数据；访问遵循条款
 - 下一步：下载有来源和时间口径的数据；记录缺失值、版本及统计定义。
 - 官方来源：https://data.worldbank.org/
+- 核对日期：2026-12-02
 
 ## FA-030 · UCI Machine Learning Repository
 - 类别：开放数据｜身份：独立可用
@@ -271,3 +300,104 @@
 - 地区：无机构身份要求
 - 下一步：用 Iris 复现第一个可验证的基准实验；保留引用、版本及限制。
 - 官方来源：https://archive.ics.uci.edu/dataset/53/iris
+- 核对日期：2026-12-02
+
+## FA-031 · NLnet 开源研发资助
+- 类别：科研资助｜身份：独立可用
+- 资源：首笔通常 €5,000–€50,000，按成本补偿机制支持研发
+- 资格：个人或组织可申请；仅符合各基金主题的开源研发；严格限制生成式 AI 写申请及项目
+- 状态：2027-01-03 12:00 CET 截止（当前申请页）
+- 地区：EU 支持的基金要求较强欧洲关联；核对每个基金
+- 下一步：阅读 https://nlnet.nl/funding/ 与生成式 AI 政策；自行用真实英文撰写申请；按规定披露辅助使用及日志。
+- 官方来源：https://nlnet.nl/propose/
+- 核对日期：2026-12-03
+
+## FA-032 · BlueDot Rapid Grants
+- 类别：科研资助｜身份：独立可用
+- 资源：最高 $20,000；可支持研究时间、工具及计算资源
+- 资格：推进 AI 安全或生物安全方向的个人；无须先参加课程；按项目审核
+- 状态：官网接受申请；竞争性，不保证获批
+- 地区：官方明确不能向中国、印度、俄罗斯等列明国家付款；申请前查完整清单
+- 下一步：提交真实的项目、预算、预期结果；经费按约定用途使用；完成后提交报告。
+- 官方来源：https://bluedot.org/grants/rapid
+- 核对日期：2026-12-03
+
+## FA-033 · BlueDot Career Transition Grants
+- 类别：科研资助｜身份：独立可用
+- 资源：通常 $20,000–$200,000，支持全职职业转型
+- 资格：全职进入 AI 安全等指定方向；不能同时保留全职或兼职岗位
+- 状态：官网接受申请；竞争性资助
+- 地区：同 BlueDot 付款限制：中国、印度等不可付款；核对完整清单
+- 下一步：说明真实职业背景、学习与研究计划、里程碑及全职投入条件。
+- 官方来源：https://bluedot.org/grants/career-transition
+- 核对日期：2026-12-03
+
+## FA-034 · BlueDot Seed Grants
+- 类别：科研资助｜身份：独立可用
+- 资源：$20,000–$200,000；支持新项目或组织最初 6–12 个月
+- 资格：具备合理假设和执行能力；AI 安全等指定方向；需资助协议及进展报告
+- 状态：官网有申请入口；竞争性资助
+- 地区：同 BlueDot 付款限制；中国等不可付款；核对完整清单
+- 下一步：先验证问题和初步成果；按官方表单准备里程碑及预算；非通用创业补贴。
+- 官方来源：https://bluedot.org/grants/seed
+- 核对日期：2026-12-03
+
+## FA-035 · Coefficient Giving 技术 AI 安全研究
+- 类别：科研资助｜身份：资格待核
+- 资源：研究经费、API 或云算力支出、研究组织建设等；金额按项目
+- 资格：聚焦降低先进 AI 风险；个人及组织的具体资格、尽调与当前项目规则需核对
+- 状态：基金页面说明技术研究申请滚动评审
+- 地区：合法收款、尽调及地区条款需确认
+- 下一步：查看当前 Technical AI Safety 入口；准备实际研究设计、已有证据和预算；不沿用历史 RFP 金额作承诺。
+- 官方来源：https://coefficientgiving.org/funds/navigating-transformative-ai/
+- 核对日期：2026-12-03
+
+## FA-036 · Wellcome Discovery Awards
+- 类别：科研资助｜身份：科研身份
+- 资源：按研究计划核定资金；官方披露历史平均资助约 £3.5m
+- 资格：资深科研人员或其领导团队；健康及相关基础研究；须合格管理机构
+- 状态：全年可申请；竞争性资助
+- 地区：2026-10-29 起限英国及指定非洲、南亚、东南亚中低收入地区的合格机构；中国大陆不在范围
+- 下一步：先查管理机构及职业阶段资格；需真实机构支持，不是独立个人通用补贴。
+- 官方来源：https://wellcome.org/research-funding/schemes/wellcome-discovery-awards
+- 核对日期：2026-12-03
+
+## FA-037 · Hugging Face Community GPU Grants
+- 类别：云算力｜身份：独立可用
+- 资源：经审核可获 Space GPU 升级资助；非现金、非无限制服务器
+- 资格：已有创新 Space；审核决定；创建及运行某些 Space 可能要求付费方案
+- 状态：官方文档提供申请入口；不保证获批
+- 地区：账户及服务可用地区；费用看当前产品条款
+- 下一步：先搭建可公开验证的研究 Demo，再到 Space 硬件设置申请社区 GPU 资助；核对计费与休眠设置。
+- 官方来源：https://huggingface.co/docs/hub/main/en/spaces-gpus
+- 核对日期：2026-12-03
+
+## FA-038 · DOAJ 开放获取期刊目录
+- 类别：文献检索｜身份：独立可用
+- 资源：免费查找开放获取期刊、文章和无发表费期刊
+- 资格：公开查询；投稿另有期刊审核，OA 不代表免费发表
+- 状态：开放检索目录
+- 地区：全球期刊；按网站及期刊条款
+- 下一步：按研究方向、期刊与费用筛选；回到期刊官网核实 APC、审稿政策、许可与真伪。
+- 官方来源：https://doaj.org/
+- 核对日期：2026-12-03
+
+## FA-039 · Harvard Dataverse Repository
+- 类别：成果发布｜身份：独立可用
+- 资源：免费研究数据与代码归档、引用和检索
+- 资格：各学科、哈佛校内外研究者；数据许可、隐私、大小及服务规则适用
+- 状态：开放数据归档平台
+- 地区：全球研究者；遵循使用条款
+- 下一步：准备元数据、许可、数据字典和复现代码；确认可以合法分享；公开归档不等于同行评审。
+- 官方来源：https://support.dataverse.harvard.edu/
+- 核对日期：2026-12-03
+
+## FA-040 · Dryad 数据发布费减免
+- 类别：成果发布｜身份：独立可用
+- 资源：无力支付的数据作者可申请费用减免；不保证获批
+- 资格：任何作者可申请减免；超过 10 GB 的数据不获减免
+- 状态：官方减免申请表；先申请再提交数据
+- 地区：以实际支付、许可及服务条款为准
+- 下一步：先看数据体积、机构资助与刊物覆盖；如确实缺乏经费，提交费用减免申请并等回复。
+- 官方来源：https://datadryad.org/help/requirements/costs
+- 核对日期：2026-12-03

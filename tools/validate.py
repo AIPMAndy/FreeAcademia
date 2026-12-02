@@ -1,11 +1,13 @@
 from pathlib import Path
 import json,csv,re
+from datetime import date
 from urllib.parse import urlparse
 root=Path(__file__).resolve().parents[1]
 d=json.loads((root/'data/opportunities.json').read_text())
 fields={'id','title','category','audience','value','eligibility','status','region','url','action','checked'}
 assert len(d)==len({x['id'] for x in d})
 assert all(set(x)==fields and all(x.values()) for x in d)
+assert all(re.fullmatch(r'FA-\d{3,}',x['id']) and date.fromisoformat(x['checked']) for x in d)
 assert all(urlparse(x['url']).scheme=='https' and urlparse(x['url']).netloc for x in d)
 assert all(x['audience'] in {'独立可用','科研身份','在读学生','资格待核'} for x in d)
 with (root/'data/opportunities.csv').open(encoding='utf-8-sig') as f:
