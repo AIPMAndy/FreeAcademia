@@ -67,6 +67,43 @@ jobs:
                           page.locator('#audience').select_option('')
                           page.locator('#category').select_option('')
                           expect(cards).to_have_count(len(data))
+                          china = page.locator('#cn-eligibility')
+                          benefit = page.locator('#benefit-type')
+
+                          def visible_ids():
+                              return cards.evaluate_all('(els) => els.map(el => el.dataset.id)')
+
+                          for status in ('符合条件', '存在明确限制', '需要进一步确认'):
+                              china.select_option(status)
+                              expected = [x['id'] for x in data if x['cn_eligibility'] == status]
+                              assert visible_ids() == expected
+
+                          china.select_option('存在明确限制')
+                          benefit.select_option('现金资助')
+                          search.fill('BlueDot')
+                          assert visible_ids() == ['FA-032', 'FA-033', 'FA-034']
+                          expect(cards.first).to_contain_text('不能向中国付款')
+                          cards.first.locator('summary').click()
+                          expect(cards.first.get_by_role('link', name='大陆资格依据')).to_have_attribute(
+                              'href', 'https://bluedot.org/grants/rapid')
+                          with page.expect_download() as event:
+                              export.click()
+                          with open(event.value.path(), encoding='utf-8-sig', newline='') as f:
+                              assert list(csv.DictReader(f)) == [
+                                  x for x in data if x['id'] in ('FA-032', 'FA-033', 'FA-034')]
+
+                          china.select_option('需要进一步确认')
+                          benefit.select_option('免费算力')
+                          search.fill('Hugging Face')
+                          assert visible_ids() == ['FA-037']
+                          china.select_option('符合条件')
+                          expect(cards).to_have_count(0)
+                          expect(export).to_be_disabled()
+
+                          search.fill('')
+                          china.select_option('')
+                          benefit.select_option('')
+                          expect(cards).to_have_count(len(data))
                           summary = cards.first.locator('summary')
                           summary.focus()
                           summary.press('Enter')
