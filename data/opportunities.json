@@ -10,7 +10,12 @@
     "url": "https://antigravity.google/use-cases/science/",
     "action": "查看官方申请表；准备研究问题、验证方案及真实身份信息。",
     "id": "FA-001",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "订阅权益",
+    "cn_reason": "科研计划要求科研人员身份；Antigravity 服务地区清单未列中国大陆。",
+    "cn_source": "https://antigravity.google/docs/faq?authuser=1",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Anthropic 科学家订阅计划",
@@ -23,7 +28,12 @@
     "url": "https://www.anthropic.com/news/expanding-support-for-scientists",
     "action": "先核对研究领域及当前计划条款，不把优惠席位视为自动可领。",
     "id": "FA-002",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "订阅权益",
+    "cn_reason": "科学家席位使用 Claude 产品；中国大陆未列入 Claude 官方支持地区。",
+    "cn_source": "https://www.anthropic.com/legal/supported-regions",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Anthropic AI for Science",
@@ -36,7 +46,12 @@
     "url": "https://www.anthropic.com/ai-for-science-program-rules",
     "action": "同时阅读公告 https://www.anthropic.com/news/ai-for-science-program ，确认当前申请入口和资格。",
     "id": "FA-003",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "API 额度",
+    "cn_reason": "计划规则明确排除中国的合法居民。",
+    "cn_source": "https://www.anthropic.com/ai-for-science-program-rules",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "OpenAI Researcher Access",
@@ -49,7 +64,12 @@
     "url": "https://help.openai.com/en/articles/10139500-researcher-access-program-faq",
     "action": "通过 https://openai.com/form/researcher-access-program/ 提交真实研究计划和预算。",
     "id": "FA-004",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "API 额度",
+    "cn_reason": "申请人须有合格研究机构等实际隶属关系，并位于 API 支持地区；中国大陆未列入。",
+    "cn_source": "https://help.openai.com/en/articles/5347006-openai-api-supported-countries-and-territories",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "ChatGPT for Academic Researchers",
@@ -62,7 +82,12 @@
     "url": "https://openai.com/science/researcher-access/",
     "action": "查阅当前批次；确认席位、截止时间和地区。",
     "id": "FA-005",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "订阅权益",
+    "cn_reason": "官方排除中国及香港，申请人须符合教研人员或博士后身份要求。",
+    "cn_source": "https://openai.com/science/researcher-access/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Rosalind Academic Plan",
@@ -75,7 +100,12 @@
     "url": "https://openai.com/science/researcher-access/",
     "action": "由真实实验室负责人申请；设置需付款卡，不含 API 额度。",
     "id": "FA-006",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "订阅权益",
+    "cn_reason": "仅限美国高校合格实验室，由负责人或指定代表申请。",
+    "cn_source": "https://openai.com/science/researcher-access/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Google Cloud Research Credits",
@@ -88,7 +118,12 @@
     "url": "https://support.google.com/google-cloud-higher-ed/answer/10324705",
     "action": "核对身份和地区，列出计算、存储、数据传输预算。",
     "id": "FA-007",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "免费算力",
+    "cn_reason": "研究额度面向指定国家或地区的合格高校研究人员；中国大陆未列入。",
+    "cn_source": "https://support.google.com/google-cloud-higher-ed/answer/10324705",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "AWS Cloud Credit for Research",
@@ -101,7 +136,12 @@
     "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/",
     "action": "核对研究范围、支持服务和地区；额度不等于现金，避免超额账单。",
     "id": "FA-008",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "免费算力",
+    "cn_reason": "官方 FAQ 明确目前无法处理来自大中华区的申请。",
+    "cn_source": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "GitHub Student Developer Pack",
@@ -114,7 +154,12 @@
     "url": "https://education.github.com/pack",
     "action": "提交真实在读证明；每项权益的有效期和限制单独核查。",
     "id": "FA-009",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "订阅权益",
+    "cn_reason": "须验证当前在读身份；合作权益另有各自的地区规则。",
+    "cn_source": "https://education.github.com/pack",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Experiment 科研众筹",
@@ -127,7 +172,12 @@
     "url": "https://experiment.com/faq",
     "action": "阅读 https://experiment.com/guide/create ；准备预算、方法、AI 使用披露；众筹存在费用与失败风险。",
     "id": "FA-010",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "需要进一步确认",
+    "benefit_type": "现金资助",
+    "cn_reason": "非美国项目需走平台的国际收款流程；先确认中国大陆个人可加入试点并合规收款。",
+    "cn_source": "https://experiment.com/guide/extra",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Experiment Research Challenges",
@@ -140,7 +190,12 @@
     "url": "https://experiment.com/grants",
     "action": "选择匹配课题；逐项核对当前状态、金额、支付和平台费。",
     "id": "FA-011",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "需要进一步确认",
+    "benefit_type": "现金资助",
+    "cn_reason": "逐个确认挑战仍开放、接受大陆独立申请人及其收款方式。",
+    "cn_source": "https://experiment.com/guide/extra",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Experiment Living Thresholds – Oceans",
@@ -148,12 +203,17 @@
     "audience": "独立可用",
     "value": "入选项目最多 $10,000；预算需计入 8% 平台费",
     "eligibility": "独立研究者、院校实验室、NGO、业余研究者等；不资助营利企业；海洋与沿海生态",
-    "status": "具体截止日期待复核；不可默认开放",
+    "status": "本轮已于 2026-10-16 截止",
     "region": "可从美国合法收款并满足 PayPal 等限制",
     "url": "https://experiment.com/programs/living-thresholds",
     "action": "核对截止日期、主题和收款条件；优先现有数据研究。",
     "id": "FA-012",
-    "checked": "2026-12-02"
+    "checked": "2026-12-03",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "现金资助",
+    "cn_reason": "本轮已截止；原规则还要求能合法接收美国款项并符合指定付款方式。",
+    "cn_source": "https://experiment.com/programs/living-thresholds",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Anthropic Fellows Program",
@@ -161,12 +221,17 @@
     "audience": "独立可用",
     "value": "导师与研究算力；津贴及地区看当前岗位",
     "eligibility": "技术能力优先；公告说明不要求博士、既往 ML 经历或论文",
-    "status": "历史招募公告；新批次需复核",
-    "region": "工作地点、授权以当前岗位为准",
+    "status": "以当前招聘页面为准",
+    "region": "美国、英国或加拿大；须当地工作许可",
     "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/",
     "action": "准备可复现实验、代码和研究陈述；核查当前是否开放。",
     "id": "FA-013",
-    "checked": "2026-12-02"
+    "checked": "2026-12-03",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "现金资助",
+    "cn_reason": "当前招聘要求人在美国、英国或加拿大，并持当地工作许可；远程也仅限这三国。",
+    "cn_source": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "NASA Citizen Science",
@@ -179,7 +244,12 @@
     "url": "https://science.nasa.gov/citizen-science/",
     "action": "从 Galaxy Zoo 等在线分类项目开始；遵循项目规则，不保证署名或报酬。",
     "id": "FA-014",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "可参与面向公众的开放项目；具体任务的地区、年龄或参与要求以项目页为准。",
+    "cn_source": "https://science.nasa.gov/citizen-science/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Zooniverse",
@@ -192,7 +262,12 @@
     "url": "https://www.zooniverse.org/",
     "action": "选择感兴趣的项目，完成教程，记录个人贡献；署名和报酬非自动获得。",
     "id": "FA-015",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "面向公众开放志愿参与；按具体项目说明操作。",
+    "cn_source": "https://zooniverse.freshdesk.com/support/solutions/articles/44001770570-who-can-participate-",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Gemini for Science",
@@ -205,7 +280,12 @@
     "url": "https://ai.google/gemini-for-science/",
     "action": "从公开论文或非敏感数据开始；核对每个工具可用性与成本。",
     "id": "FA-016",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "需要进一步确认",
+    "benefit_type": "其他资源",
+    "cn_reason": "页面汇总多项实验工具，逐个核对账户、地区与发布范围。",
+    "cn_source": "https://ai.google/gemini-for-science/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Antigravity Scientific Literature",
@@ -218,7 +298,12 @@
     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
     "action": "安装 Scientific Literature 插件；先用少量开放论文核对提取结果和引用。",
     "id": "FA-017",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "其他资源",
+    "cn_reason": "此工作流依赖 Google Antigravity；其服务地区清单未列中国大陆。",
+    "cn_source": "https://antigravity.google/docs/faq?authuser=1",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Google Colab",
@@ -231,7 +316,12 @@
     "url": "https://research.google.com/colaboratory/faq.html",
     "action": "先用 CPU 复现实验；不要把免费额度当作持续服务器。",
     "id": "FA-018",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "需要进一步确认",
+    "benefit_type": "免费算力",
+    "cn_reason": "官方 FAQ 介绍免费层及动态配额；需单独确认大陆账户的服务与 GPU 可用性。",
+    "cn_source": "https://research.google.com/colaboratory/faq.html",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Kaggle Notebooks",
@@ -244,7 +334,12 @@
     "url": "https://www.kaggle.com/docs/notebooks",
     "action": "先用公开数据集，记录 notebook 版本与随机种子。",
     "id": "FA-019",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "需要进一步确认",
+    "benefit_type": "免费算力",
+    "cn_reason": "需核对大陆账户可用性、验证要求和免费加速器配额。",
+    "cn_source": "https://www.kaggle.com/docs/notebooks",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Jupyter",
@@ -257,7 +352,12 @@
     "url": "https://jupyter.org/",
     "action": "安装 JupyterLab，运行代码并记录环境和输出。",
     "id": "FA-020",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "开源软件可本地安装运行，无需高校身份。",
+    "cn_source": "https://jupyter.org/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "OpenAlex",
@@ -270,7 +370,12 @@
     "url": "https://openalex.org/transparency",
     "action": "用关键词、年份及作者定位文献；不要把引文数当作证据质量。",
     "id": "FA-021",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "公开书目数据可用于独立研究；API 账户和额度按官方规则。",
+    "cn_source": "https://openalex.org/transparency",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Crossref REST API",
@@ -283,7 +388,12 @@
     "url": "https://www.production.crossref.org/documentation/retrieve-metadata/rest-api/",
     "action": "用 DOI 校验标题、作者和年份，再回到原文确认主张。",
     "id": "FA-022",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "公开 REST API 面向公众；遵循使用规范和请求限制。",
+    "cn_source": "https://www.production.crossref.org/documentation/retrieve-metadata/rest-api/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "PubMed",
@@ -296,7 +406,12 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/",
     "action": "使用 MeSH 和明确纳入标准；找到开放全文，不绕过付费墙。",
     "id": "FA-023",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "开放检索书目与摘要；各期刊全文权限另计。",
+    "cn_source": "https://pubmed.ncbi.nlm.nih.gov/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Zotero",
@@ -309,7 +424,12 @@
     "url": "https://www.zotero.org/",
     "action": "创建项目文献库、去重、标注原文页码并导出 BibTeX。",
     "id": "FA-024",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "开源桌面工具可供个人使用；云同步存储另有免费配额及付费档位。",
+    "cn_source": "https://www.zotero.org/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "ORCID",
@@ -322,7 +442,12 @@
     "url": "https://info.orcid.org/researcher-faq/",
     "action": "注册 ORCID iD，真实填写研究成果和隶属关系。",
     "id": "FA-025",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "个人可注册 ORCID iD；填写真实信息，机构隶属关系按实际情况填写。",
+    "cn_source": "https://info.orcid.org/researcher-faq/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "OSF",
@@ -335,7 +460,12 @@
     "url": "https://help.osf.io/article/342-getting-started-on-the-osf",
     "action": "建项目，先记录研究设计，再公开适合分享的材料。",
     "id": "FA-026",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "可用个人账户建立研究项目；具体功能按项目与账户规则。",
+    "cn_source": "https://help.osf.io/article/342-getting-started-on-the-osf",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Zenodo",
@@ -348,7 +478,12 @@
     "url": "https://help.zenodo.org/docs/deposit/",
     "action": "发布代码、报告、数据许可及版本；需要时先预留 DOI。",
     "id": "FA-027",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "可用个人账户提交符合要求的研究成果；遵守内容、权属与许可政策。",
+    "cn_source": "https://help.zenodo.org/docs/deposit/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "arXiv",
@@ -361,7 +496,12 @@
     "url": "https://info.arxiv.org/help/endorsement.html",
     "action": "先检查学科范围及背书要求；不把预印本当成正式同行评审论文。",
     "id": "FA-028",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "无机构邮箱的作者可寻求个人背书；首次投稿或进入新类别时须按官方规定获背书，并接受审核。",
+    "cn_source": "https://info.arxiv.org/help/endorsement.html",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "World Bank Open Data",
@@ -374,7 +514,12 @@
     "url": "https://data.worldbank.org/",
     "action": "下载有来源和时间口径的数据；记录缺失值、版本及统计定义。",
     "id": "FA-029",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "公开数据可用于独立研究；遵守具体数据集许可。",
+    "cn_source": "https://data.worldbank.org/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "UCI Machine Learning Repository",
@@ -387,7 +532,12 @@
     "url": "https://archive.ics.uci.edu/dataset/53/iris",
     "action": "用 Iris 复现第一个可验证的基准实验；保留引用、版本及限制。",
     "id": "FA-030",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "Iris 数据可公开下载，按该数据集许可使用。",
+    "cn_source": "https://archive.ics.uci.edu/dataset/53/iris",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "NLnet 开源研发资助",
@@ -400,7 +550,12 @@
     "url": "https://nlnet.nl/propose/",
     "action": "阅读 https://nlnet.nl/funding/ 与生成式 AI 政策；自行用真实英文撰写申请；按规定披露辅助使用及日志。",
     "id": "FA-031",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "cn_eligibility": "需要进一步确认",
+    "benefit_type": "现金资助",
+    "cn_reason": "逐基金核对个人申请、欧洲关联与收款。下轮为 2027-01-03 12:00 CET；遵守生成式 AI 政策。",
+    "cn_source": "https://nlnet.nl/propose/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "BlueDot Rapid Grants",
@@ -413,7 +568,12 @@
     "url": "https://bluedot.org/grants/rapid",
     "action": "提交真实的项目、预算、预期结果；经费按约定用途使用；完成后提交报告。",
     "id": "FA-032",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "现金资助",
+    "cn_reason": "官方明确不能向中国付款。",
+    "cn_source": "https://bluedot.org/grants/rapid",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "BlueDot Career Transition Grants",
@@ -426,7 +586,12 @@
     "url": "https://bluedot.org/grants/career-transition",
     "action": "说明真实职业背景、学习与研究计划、里程碑及全职投入条件。",
     "id": "FA-033",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "现金资助",
+    "cn_reason": "官方明确不能向中国付款。",
+    "cn_source": "https://bluedot.org/grants/career-transition",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "BlueDot Seed Grants",
@@ -439,7 +604,12 @@
     "url": "https://bluedot.org/grants/seed",
     "action": "先验证问题和初步成果；按官方表单准备里程碑及预算；非通用创业补贴。",
     "id": "FA-034",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "现金资助",
+    "cn_reason": "官方明确不能向中国付款。",
+    "cn_source": "https://bluedot.org/grants/seed",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Coefficient Giving 技术 AI 安全研究",
@@ -452,7 +622,12 @@
     "url": "https://coefficientgiving.org/funds/navigating-transformative-ai/",
     "action": "查看当前 Technical AI Safety 入口；准备实际研究设计、已有证据和预算；不沿用历史 RFP 金额作承诺。",
     "id": "FA-035",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "cn_eligibility": "需要进一步确认",
+    "benefit_type": "现金资助",
+    "cn_reason": "按具体征集确认仍开放、个人或机构资格、地区和拨款方式。",
+    "cn_source": "https://coefficientgiving.org/funds/navigating-transformative-ai/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Wellcome Discovery Awards",
@@ -465,7 +640,12 @@
     "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
     "action": "先查管理机构及职业阶段资格；需真实机构支持，不是独立个人通用补贴。",
     "id": "FA-036",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "cn_eligibility": "存在明确限制",
+    "benefit_type": "现金资助",
+    "cn_reason": "主申请人须依托指定地区的合格管理机构；中国大陆不在该范围。",
+    "cn_source": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Hugging Face Community GPU Grants",
@@ -478,7 +658,12 @@
     "url": "https://huggingface.co/docs/hub/main/en/spaces-gpus",
     "action": "先搭建可公开验证的研究 Demo，再到 Space 硬件设置申请社区 GPU 资助；核对计费与休眠设置。",
     "id": "FA-037",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "cn_eligibility": "需要进一步确认",
+    "benefit_type": "免费算力",
+    "cn_reason": "已有可演示的 Space 后可在设置中提交 GPU 资助请求；需核对大陆账户资格，升级须审批。",
+    "cn_source": "https://huggingface.co/docs/hub/main/en/spaces-gpus",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "DOAJ 开放获取期刊目录",
@@ -491,7 +676,12 @@
     "url": "https://doaj.org/",
     "action": "按研究方向、期刊与费用筛选；回到期刊官网核实 APC、审稿政策、许可与真伪。",
     "id": "FA-038",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "公开提供开放获取期刊目录；文章使用按各期刊授权。",
+    "cn_source": "https://doaj.org/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Harvard Dataverse Repository",
@@ -504,7 +694,12 @@
     "url": "https://support.dataverse.harvard.edu/",
     "action": "准备元数据、许可、数据字典和复现代码；确认可以合法分享；公开归档不等于同行评审。",
     "id": "FA-039",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "公开仓储面向世界各地研究者；提交及访问按账户和数据条款。",
+    "cn_source": "https://support.dataverse.harvard.edu/",
+    "cn_checked": "2026-12-03"
   },
   {
     "title": "Dryad 数据发布费减免",
@@ -517,6 +712,11 @@
     "url": "https://datadryad.org/help/requirements/costs",
     "action": "先看数据体积、机构资助与刊物覆盖；如确实缺乏经费，提交费用减免申请并等回复。",
     "id": "FA-040",
-    "checked": "2026-12-03"
+    "checked": "2026-12-03",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "其他资源",
+    "cn_reason": "缺资金的作者可申请发布费减免；须先获批，超过 10 GB 的提交不获减免。",
+    "cn_source": "https://datadryad.org/help/requirements/costs",
+    "cn_checked": "2026-12-03"
   }
 ]
