@@ -25,7 +25,7 @@ jobs:
         run: |
           set -euo pipefail
           for i in $(seq 1 36); do
-            run=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/runs" -f head_sha="$GITHUB_SHA" -f per_page=100 --jq '[.workflow_runs[] | select(.name == "pages build and deployment" and .head_sha == env.GITHUB_SHA and .head_branch == "main")] | sort_by(.created_at) | last // {}')
+            run=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/runs" -f head_sha="$GITHUB_SHA" -f per_page=100 | jq -c --arg sha "$GITHUB_SHA" '[.workflow_runs[] | select(.name == "pages build and deployment" and .head_sha == $sha and .head_branch == "main")] | sort_by(.created_at) | last // {}')
             id=$(jq -r '.id // empty' <<<"$run")
             status=$(jq -r '.status // empty' <<<"$run")
             conclusion=$(jq -r '.conclusion // empty' <<<"$run")
