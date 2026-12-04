@@ -2,7 +2,7 @@
 
 Open science, practical research opportunities, and verifiable AI-assisted workflows for everyone.
 
-This Chinese-first v0.2 contains a searchable, offline-capable web directory of 40 research opportunities and tools, an introduction to rigorous research, reusable prompts, a funding playbook and application template, and a reproducible baseline experiment. Each listing includes its official source, eligibility, region, status, next step and initial review date.
+This Chinese-first site contains a searchable, offline-capable directory of 41 research opportunities and tools, an introduction to rigorous research, reusable prompts, a funding playbook and application template, and a reproducible baseline experiment. Each listing includes its official source, eligibility, region, status, next step and initial review date.
 
 Open `index.html` in a browser or explore `data/opportunities.json` and `data/opportunities.csv`. See [deployment instructions](README.md) and [contribution policy](CONTRIBUTING.md).
 
