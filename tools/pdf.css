@@ -11,7 +11,9 @@ header h1.title { color: #174c80; font-size: 26pt; margin: 0 0 5mm; }
 header p.author { color: #526171; }
 nav#TOC { padding: 6mm 0; }
 nav#TOC ul { padding-left: 1.4em; }
-h1 { break-before: page; font-size: 20pt; color: #174c80; margin: 0 0 5mm; }
+/* Keep the cover and directory separate; flow short handbook chapters naturally. */
+h1 { break-before: auto; break-after: avoid; font-size: 20pt; color: #174c80; margin: 8mm 0 5mm; }
+nav#TOC + h1, h1#全球学术机会目录 { break-before: page; margin-top: 0; }
 header h1.title { break-before: auto; }
 h2 { font-size: 14pt; color: #174c80; margin: 5mm 0 2mm; break-after: avoid; }
 h3 { break-after: avoid; }
