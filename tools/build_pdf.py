@@ -59,7 +59,17 @@ def main():
 
 [源代码与更新记录](https://github.com/AIPMAndy/FreeAcademia)
 """
-    markdown = "\n\n".join([intro] + [chapter(p) for p in SOURCES])
+    # GFM's bare-URL parser consumes adjacent full-width date parentheses.
+    # Make the canonical directory's source URLs explicit Markdown autolinks.
+    # Do not change dates, destination URLs or the generated source document.
+    directory = chapter(SOURCES[-1])
+    expected_links = {r[k] for r in data for k in ("url", "cn_source")}
+    source_pattern = r"^(- (?:大陆资格依据|官方来源)：)(https?://[^\s（<>]+)(?=（|$)"
+    found = re.findall(source_pattern, directory, flags=re.MULTILINE)
+    assert len(found) == 2 * len(data), "Unexpected directory source link count"
+    assert {url for _, url in found} == expected_links, "Directory source URLs differ from canonical data"
+    directory = re.sub(source_pattern, lambda m: f"{m[1]}<{m[2]}>", directory, flags=re.MULTILINE)
+    markdown = "\n\n".join([intro] + [chapter(p) for p in SOURCES[:-1]] + [directory])
     html = subprocess.run(
         ["pandoc", "--from=gfm+autolink_bare_uris", "--to=html5", "--standalone",
          "--toc", "--toc-depth=1", "--metadata=title:FreeAcademia · 科研实战手册",
