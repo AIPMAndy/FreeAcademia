@@ -25,6 +25,18 @@ python tools/validate.py
 - [可复现教学实验](examples/README.md)：使用真实公开 Iris 数据，检验分类基线。
 - [数据 CSV](data/opportunities.csv) / [JSON](data/opportunities.json)：可二次开发。
 
+## PDF 手册（候选生成链路）
+
+PDF 从现有科研手册、申请模板、Agent 指令库、教学实验说明及结构化目录生成；不另写一份事实来源。需安装 Pandoc、Noto CJK 字体和 Python 依赖 `weasyprint==68.0 pymupdf==1.26.7`，运行：
+
+```bash
+python tools/build.py
+python tools/validate.py
+python tools/build_pdf.py
+```
+
+输出位于 `build/pdf/`，包含 PDF、源文件哈希清单及逐页渲染。CI 仅保存候选产物供检查；未完成视觉审核及 Pages 发布前不提供正式 PDF 下载承诺。
+
 ## 为什么做 FreeAcademia
 
 AI 降低文献梳理、编码、数据分析和部分计算实验的执行成本；研究者仍须负责问题质量、伦理、数据使用权、证据验证和结论的准确性。Google Antigravity 的科学计划、Anthropic 科研权益与 OpenAI 科研资助说明这一趋势值得持续关注。项目的目标不是刷资格、批量生成论文，而是让真实科研更容易开展。
