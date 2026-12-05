@@ -718,5 +718,23 @@
     "cn_reason": "缺资金的作者可申请发布费减免；须先获批，超过 10 GB 的提交不获减免。",
     "cn_source": "https://datadryad.org/help/requirements/costs",
     "cn_checked": "2026-12-03"
+  },
+  {
+    "title": "GUAN 个人基金（2026）",
+    "category": "科研资助",
+    "audience": "独立可用",
+    "value": "人民币现金资助，按档拟定：400–600 元、800–1,200 元、1,500–2,500 元。",
+    "eligibility": "中国籍申请人，或成果在中国境内（含港澳台）完成；不限年龄和机构身份。面向基础科学及相关实验、工程、教育或科普成果。",
+    "status": "开放申请，2026-12-31 截止（未公布具体时刻）；次年 1 月评审及资助。",
+    "region": "接受大陆个人。中国国籍或成果完成地点须满足资助方要求。",
+    "url": "https://www.guanjihuan.com/fund/",
+    "action": "按资助方页面提交 PDF，说明个人信息及近五年的一项代表性成果。收款信息可获选后与资助方确认。",
+    "id": "FA-041",
+    "checked": "2026-12-04",
+    "cn_eligibility": "符合条件",
+    "benefit_type": "现金资助",
+    "cn_reason": "官方明确接受自由职业者。入选后可通过本人微信、支付宝或银行卡收人民币转账。",
+    "cn_source": "https://www.guanjihuan.com/fund/",
+    "cn_checked": "2026-12-04"
   }
 ]
