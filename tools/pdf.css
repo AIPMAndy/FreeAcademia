@@ -1,0 +1,28 @@
+@page {
+  size: A4;
+  margin: 18mm 18mm 19mm;
+  @bottom-left { content: "FreeAcademia / AI 酋长 Andy"; font-size: 8pt; color: #526171; }
+  @bottom-right { content: counter(page) " / " counter(pages); font-size: 8pt; color: #526171; }
+}
+html { font-family: "Noto Sans CJK SC", sans-serif; font-size: 10pt; color: #182433; }
+body { max-width: none; margin: 0; line-height: 1.65; }
+header { padding: 12mm 0 8mm; border-bottom: 2pt solid #174c80; }
+header h1.title { color: #174c80; font-size: 26pt; margin: 0 0 5mm; }
+header p.author { color: #526171; }
+nav#TOC { padding: 6mm 0; }
+nav#TOC ul { padding-left: 1.4em; }
+/* Keep the cover and directory separate; flow short handbook chapters naturally. */
+h1 { break-before: auto; break-after: avoid; font-size: 20pt; color: #174c80; margin: 8mm 0 5mm; }
+nav#TOC + h1, h1#全球学术机会目录 { break-before: page; margin-top: 0; }
+header h1.title { break-before: auto; }
+h2 { font-size: 14pt; color: #174c80; margin: 5mm 0 2mm; break-after: avoid; }
+h3 { break-after: avoid; }
+p, li { orphans: 2; widows: 2; }
+a { color: #174c80; text-decoration: underline; overflow-wrap: anywhere; }
+table { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 3mm 0; }
+thead { display: table-header-group; }
+th, td { border: .5pt solid #b9c6d3; padding: 2mm; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #eef3f8; text-align: left; }
+tr { break-inside: avoid; }
+code, pre { font-family: "Noto Sans Mono CJK SC", "Noto Sans CJK SC", monospace; font-size: 9pt; overflow-wrap: anywhere; white-space: pre-wrap; }
+blockquote { border-left: 2pt solid #174c80; padding-left: 4mm; margin: 3mm 0; color: #455363; }

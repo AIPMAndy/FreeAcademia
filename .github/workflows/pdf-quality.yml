@@ -1,0 +1,36 @@
+name: Research handbook PDF QA
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pdf:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF rendering tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc fonts-noto-cjk libpango-1.0-0 libpangoft2-1.0-0
+          python -m pip install weasyprint==68.0 pymupdf==1.26.7
+      - name: Build from canonical sources
+        run: |
+          python tools/build.py
+          python tools/validate.py
+          git diff --exit-code
+          python tools/build_pdf.py
+      - name: Preserve PDF and QA renders
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: freeacademia-pdf-qa-${{ github.run_attempt }}
+          path: build/pdf/
+          if-no-files-found: error
+          retention-days: 14
