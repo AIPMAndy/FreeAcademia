@@ -37,6 +37,8 @@ python tools/build_pdf.py
 
 输出位于 `build/pdf/`，包含 PDF、源文件哈希清单及逐页渲染。CI 仅保存候选产物供检查；未完成视觉审核及 Pages 发布前不提供正式 PDF 下载承诺。
 
+人工逐页视觉审核时记录实际 PDF SHA-256。发布前在拟发布版本的检出目录运行 `python tools/check_pdf_release.py --candidate build/pdf --reviewed-sha <人工审核记录的SHA-256>`。该命令检查实际 PDF 字节、QA manifest 与当前全部知识源及记录数量/日期是否一致；旧数据或重新生成的不同字节均拒绝。它不代替人工审核、不自动发布；正式发布后仍须校验公网下载字节。
+
 ## 为什么做 FreeAcademia
 
 AI 降低文献梳理、编码、数据分析和部分计算实验的执行成本；研究者仍须负责问题质量、伦理、数据使用权、证据验证和结论的准确性。Google Antigravity 的科学计划、Anthropic 科研权益与 OpenAI 科研资助说明这一趋势值得持续关注。项目的目标不是刷资格、批量生成论文，而是让真实科研更容易开展。

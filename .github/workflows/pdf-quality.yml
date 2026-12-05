@@ -20,6 +20,8 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y pandoc fonts-noto-cjk libpango-1.0-0 libpangoft2-1.0-0
           python -m pip install weasyprint==68.0 pymupdf==1.26.7
+      - name: Test release integrity gate (synthetic fixtures)
+        run: python tools/check_pdf_release.py --self-test
       - name: Build from canonical sources
         run: |
           python tools/build.py
