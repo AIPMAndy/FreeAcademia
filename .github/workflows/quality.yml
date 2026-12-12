@@ -35,7 +35,7 @@ jobs:
                       browser = p.chromium.launch()
                       for width in (360, 390, 1280):
                           context = browser.new_context(viewport={'width': width, 'height': 900},
-                                                        reduced_motion='reduce', accept_downloads=True)
+                                                        locale='zh-CN', reduced_motion='reduce', accept_downloads=True)
                           page = context.new_page()
                           errors = []
                           page.on('pageerror', lambda e: errors.append(str(e)))
