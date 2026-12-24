@@ -1,0 +1,14 @@
+# FreeAcademia 科研资助与开放资源目录
+
+> 为独立研究者、学生和科研人员整理公开资源。先核对申请资格，再看经费、算力或 API 额度的使用条件。
+
+## 怎样筛选
+
+- [机会目录](https://aipmandy.github.io/FreeAcademia/) 可按身份、类别、中国大陆资格和资源性质组合筛选。筛选后可复制链接或导出当前结果为 CSV。
+- [目录数据](https://aipmandy.github.io/FreeAcademia/data/opportunities.csv) 记录来源、核对时间和资格依据。中国大陆资格以常驻中国大陆且没有高校或科研机构身份的个人为判断对象。
+- [经费申请](https://aipmandy.github.io/FreeAcademia/#funding) 提醒申请人先核对研究方向、资格、收款地区和截止时间。
+- [实战案例](https://aipmandy.github.io/FreeAcademia/#cases) 涵盖 Iris 分类基准复现、文献核验和公民科学项目。
+
+## 引用时需要注意什么
+
+“符合条件”表示查到公开适用路径，不保证获批。请引用条目所列的官方来源并说明核对日期。申请窗口、所在地区或机构要求有变化时，以项目方的最新规则为准。
