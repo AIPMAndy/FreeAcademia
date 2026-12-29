@@ -121,15 +121,28 @@ h2{font-size:30px}footer{padding:24px 0}footer .connect{margin-top:18px}
   .shortcuts b{display:block}
 }
 </style>
+<link rel="describedby" type="application/json" href="guide.json" title="只读检索说明 · Read-only guide">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPageElement","@id":"https://aipmandy.github.io/FreeAcademia/#quick-answer","url":"https://aipmandy.github.io/FreeAcademia/#quick-answer","name":"大陆独立研究者能依靠免费 Colab 获得固定 GPU 吗？","text":"不能保证固定 GPU。Colab 会动态调整资源与用量限制。FA-018 将独立研究列为适用场景，大陆资格仍需进一步确认。资源条目核对于 2026-12-02，地区依据核对于 2026-12-03。","inLanguage":"zh-CN","citation":["https://research.google.com/colaboratory/faq.html","https://aipmandy.github.io/FreeAcademia/data/opportunities.json","https://aipmandy.github.io/FreeAcademia/docs/OPPORTUNITIES.md"]}</script>
+<style>
+#quick-answer{color:#17352b;background:#e8f3ec;border-left:4px solid #055846;margin:28px 0;padding:20px clamp(16px,2.5vw,28px);text-align:left;scroll-margin-top:18px;overflow-wrap:anywhere;min-width:0}
+#quick-answer h2{color:#17352b;font-size:clamp(19px,1.55vw,23px);line-height:1.38;letter-spacing:-.025em;margin:0 0 8px;font-weight:700}
+#quick-answer p{font-size:16px;line-height:1.7;margin:0;max-width:78ch;color:#17352b}
+#quick-answer .guide-links{display:flex;gap:0 22px;flex-wrap:wrap;padding-top:8px}
+#quick-answer a{font-size:14px;line-height:1.4;font-weight:600;display:inline-flex;align-items:center;min-height:44px;color:#055846;text-decoration:underline;text-underline-offset:.22em}
+#quick-answer a:focus-visible{outline:3px solid #055846;outline-offset:3px}
+@media (scripting:none){#language,button[data-copy]{display:none}}
+</style>
+<style>@media (scripting:none){#radar>div:has(#query),#radar .shortcuts,#radar .bar button{display:none}}</style>
 </head>
 <body>
 <a class="skip" href="#query"><span data-en="Skip to search">跳到检索</span></a>
 <header class="wrap" id="top"><a class="logo" href="#top"><i aria-hidden="true">∴</i>FreeAcademia</a><nav><a href="#radar"><span data-en="Directory">机会目录</span></a><a href="#funding"><span data-en="Funding">经费申请</span></a><a href="#roadmap"><span data-en="Roadmap">科研路线</span></a><a href="#cases"><span data-en="Examples">实战案例</span></a></nav><button type="button" class="language" id="language" aria-label="EN · Switch to English" lang="en">EN</button></header>
 <main class="wrap">
 <div class="banner"><div><div class="index">RESEARCH INDEX &nbsp; / &nbsp; 2026-12-03</div>
-<h1><span data-en="Research grants &amp; open tools">科研资助与开放资源</span></h1><p><b id="total"></b> <span data-en="listings, including">条机会与工具，</span> <b id="open"></b> <span data-en="for independent researchers.">条面向独立研究者。</span></p></div>
+<h1><span data-en="Research grants &amp; open tools">科研资助与开放资源</span></h1><p><b id="total">40</b> <span data-en="listings, including">条机会与工具，</span> <b id="open">28</b> <span data-en="for independent researchers.">条面向独立研究者。</span></p></div>
 <svg viewBox="0 0 457 180" fill="none" stroke-width="1.7" aria-hidden="true"><path d="M2 132 Q75 195,147 85 T295 83 T455 96" stroke="#6bc2a7"/><path d="M2 129 Q75 189,147 88 T295 81 T455 98" stroke="#1a7059"/><path d="M2 126 Q75 183,147 91 T295 79 T455 100" stroke="#1a7059"/><path d="M2 123 Q75 177,147 94 T295 77 T455 102" stroke="#1a7059"/><path d="M2 120 Q75 171,147 97 T295 75 T455 104" stroke="#6bc2a7"/><path d="M2 117 Q75 165,147 100 T295 73 T455 106" stroke="#1a7059"/><path d="M2 114 Q75 159,147 103 T295 71 T455 108" stroke="#1a7059"/><path d="M2 111 Q75 153,147 106 T295 69 T455 110" stroke="#1a7059"/><path d="M2 108 Q75 147,147 109 T295 67 T455 112" stroke="#6bc2a7"/><path d="M2 105 Q75 141,147 112 T295 65 T455 114" stroke="#1a7059"/><path d="M2 102 Q75 135,147 115 T295 63 T455 116" stroke="#1a7059"/><path d="M2 99 Q75 129,147 118 T295 61 T455 118" stroke="#1a7059"/><path d="M2 96 Q75 123,147 121 T295 59 T455 120" stroke="#6bc2a7"/><path d="M2 93 Q75 117,147 124 T295 57 T455 122" stroke="#1a7059"/><path d="M2 90 Q75 111,147 127 T295 55 T455 124" stroke="#1a7059"/><path d="M2 87 Q75 105,147 130 T295 53 T455 126" stroke="#1a7059"/><circle cx="185" cy="53" r="8" fill="#ec733f"/><path d="M185 63v98M185 53h240" stroke="#778c80" stroke-dasharray="3 4"/></svg></div>
 <section id="radar">
+<noscript><p>下方列出完整目录。用浏览器的页内查找搜索编号、名称或关键词。下载 <a href="data/opportunities.csv">CSV 表格</a> 或阅读 <a href="docs/OPPORTUNITIES.md">Markdown 目录</a>。</p></noscript>
 <div class="filter">
 <label class="search"><span><span data-en="Search">搜索机会</span></span><input id="query" type="search" placeholder="名称、GPU、资助…" data-placeholder="Name, GPU, grant…"></label>
 <label><span><span data-en="Affiliation">身份</span></span><select id="audience"><option value="" data-en="Any">所有身份</option></select></label>
@@ -138,11 +151,495 @@ h2{font-size:30px}footer{padding:24px 0}footer .connect{margin-top:18px}
 <label><span><span data-en="Benefit">资源性质</span></span><select id="benefit-type"><option value="" data-en="Any">所有性质</option></select></label></div>
 <div class="shortcuts"><button data-pick="符合条件"><span data-en="Mainland access">大陆独立可用</span> <b></b></button><button data-pick="现金资助"><span data-en="Grants">现金资助</span> <b></b></button><button data-pick="免费算力"><span data-en="Compute">免费算力</span> <b></b></button>
 <details><summary><span data-en="How we assess eligibility">资格怎么判断？</span></summary><p><span data-en="This check assumes an individual in mainland China without an academic affiliation. Region, payment, affiliation and closing dates may restrict access. Verify the program rules before applying.">资格以常驻中国大陆、无高校或科研机构身份的个人为准。符合条件表示有公开适用路径，实际访问、申请和审批以条目规则为准。 明确限制可能来自地区、机构身份、收款或申请窗口。待确认项需先核对官方条款。</span></p></details></div>
-<div class="bar"><h2 id="results" role="status"></h2><button id="reset"><span data-en="Reset">重置</span></button><button class="share" type="button" data-copy="link"><span data-en="Copy link">复制链接</span></button><button id="export"><span data-en="CSV (Chinese)">导出当前 CSV</span> ↓</button></div>
-<div id="cards"></div>
-<noscript>请开启 JavaScript 使用筛选，或直接查看 <a href="data/opportunities.csv">CSV 数据</a> / <a href="docs/OPPORTUNITIES.md">机会目录</a>。</noscript>
+<div class="bar"><h2 id="results" role="status">显示 40 / 40</h2><button id="reset"><span data-en="Reset">重置</span></button><button class="share" type="button" data-copy="link"><span data-en="Copy link">复制链接</span></button><button id="export"><span data-en="CSV (Chinese)">导出当前 CSV</span> ↓</button></div>
+<div id="cards"><article class="resource" data-id="FA-001">
+      <div class="ref">FA-001 / AI 权益 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>Google Antigravity Science</h3><small>科研身份 · 订阅权益</small>
+      <p>入选者 6 个月最高档使用权益，含 Gemini 4 Argon。科研计划要求科研人员身份；Antigravity 服务地区清单未列中国大陆。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>面向科研人员；资格、容量及筛选约束 · 以申请表为准</p><p>申请入口已公布；名额待确认</p>
+        <p>查看官方申请表；准备研究问题、验证方案及真实身份信息。</p><p>科研计划要求科研人员身份；Antigravity 服务地区清单未列中国大陆。</p></div>
+        <p><a href="https://antigravity.google/docs/faq?authuser=1" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://antigravity.google/use-cases/science/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-002">
+      <div class="ref">FA-002 / AI 权益 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>Anthropic 科学家订阅计划</h3><small>科研身份 · 订阅权益</small>
+      <p>科学家标准席位免费；高级席位优惠价 $15/月，为期一年（公告口径）。科学家席位使用 Claude 产品；中国大陆未列入 Claude 官方支持地区。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>面向科学家；需核对计划最新资格 · 全球计划；地区和服务可用性需复核</p><p>计划已公布；名额待确认</p>
+        <p>先核对研究领域及当前计划条款，不把优惠席位视为自动可领。</p><p>科学家席位使用 Claude 产品；中国大陆未列入 Claude 官方支持地区。</p></div>
+        <p><a href="https://www.anthropic.com/legal/supported-regions" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://www.anthropic.com/news/expanding-support-for-scientists" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-003">
+      <div class="ref">FA-003 / AI 权益 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>Anthropic AI for Science</h3><small>资格待核 · API 额度</small>
+      <p>竞争性 Claude API 研究额度。计划规则明确排除中国的合法居民。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>研究影响与 AI 加速价值；公告称科研机构研究者，最新规则另列个人条款，独立资格需确认 · 以官方规则为准</p><p>申请计划已公布；额度和资格需复核</p>
+        <p>同时阅读公告 https://www.anthropic.com/news/ai-for-science-program ，确认当前申请入口和资格。</p><p>计划规则明确排除中国的合法居民。</p></div>
+        <p><a href="https://www.anthropic.com/ai-for-science-program-rules" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://www.anthropic.com/ai-for-science-program-rules" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-004">
+      <div class="ref">FA-004 / AI 权益 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>OpenAI Researcher Access</h3><small>科研身份 · API 额度</small>
+      <p>最高 $1,000 API credits；不是现金或 ChatGPT 会员。申请人须有合格研究机构等实际隶属关系，并位于 API 支持地区；中国大陆未列入。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>活跃科研机构、研究组织或研究型非营利组织隶属关系；负责的 AI 部署、风险或社会影响研究 · API 支持地区</p><p>按季度评审；以官方表单为准</p>
+        <p>通过 https://openai.com/form/researcher-access-program/ 提交真实研究计划和预算。</p><p>申请人须有合格研究机构等实际隶属关系，并位于 API 支持地区；中国大陆未列入。</p></div>
+        <p><a href="https://help.openai.com/en/articles/5347006-openai-api-supported-countries-and-territories" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://help.openai.com/en/articles/10139500-researcher-access-program-faq" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-005">
+      <div class="ref">FA-005 / AI 权益 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>ChatGPT for Academic Researchers</h3><small>科研身份 · 订阅权益</small>
+      <p>下一轮入选者 3 个 Plus 席位，12 个月（官方页面口径）。官方排除中国及香港，申请人须符合教研人员或博士后身份要求。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>研究型教师或博士后；具体资格及批次需复核 · 官方页面注明中国及香港除外</p><p>计划页面已公布；当前批次待确认</p>
+        <p>查阅当前批次；确认席位、截止时间和地区。</p><p>官方排除中国及香港，申请人须符合教研人员或博士后身份要求。</p></div>
+        <p><a href="https://openai.com/science/researcher-access/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://openai.com/science/researcher-access/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-006">
+      <div class="ref">FA-006 / AI 权益 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>Rosalind Academic Plan</h3><small>科研身份 · 订阅权益</small>
+      <p>获批实验室最多 30 个 Business Standard 席位，最多 12 个月。仅限美国高校合格实验室，由负责人或指定代表申请。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>美国大学的生命科学实验室；PI 或指定负责人；模型另需获批 · 美国大学</p><p>计划已公布；需审批</p>
+        <p>由真实实验室负责人申请；设置需付款卡，不含 API 额度。</p><p>仅限美国高校合格实验室，由负责人或指定代表申请。</p></div>
+        <p><a href="https://openai.com/science/researcher-access/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://openai.com/science/researcher-access/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-007">
+      <div class="ref">FA-007 / 云算力 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>Google Cloud Research Credits</h3><small>科研身份 · 免费算力</small>
+      <p>博士研究生最高 $1,000 云额度（资格 FAQ）。研究额度面向指定国家或地区的合格高校研究人员；中国大陆未列入。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>合格院校或非营利研究机构的教师、博士生、博士后；普通研究生不符合 FAQ 所述资格 · 指定国家及地区；中国大陆未列出</p><p>资格页面可查；以申请状态为准</p>
+        <p>核对身份和地区，列出计算、存储、数据传输预算。</p><p>研究额度面向指定国家或地区的合格高校研究人员；中国大陆未列入。</p></div>
+        <p><a href="https://support.google.com/google-cloud-higher-ed/answer/10324705" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://support.google.com/google-cloud-higher-ed/answer/10324705" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-008">
+      <div class="ref">FA-008 / 云算力 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>AWS Cloud Credit for Research</h3><small>科研身份 · 免费算力</small>
+      <p>学生最高 $5,000 AWS promotional credit；教职/研究人员金额按申请。官方 FAQ 明确目前无法处理来自大中华区的申请。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>认证研究机构的全职教师、研究人员及在读研究生等；机构邮箱 · FAQ 目前排除大中华区</p><p>滚动审核；名额不保证</p>
+        <p>核对研究范围、支持服务和地区；额度不等于现金，避免超额账单。</p><p>官方 FAQ 明确目前无法处理来自大中华区的申请。</p></div>
+        <p><a href="https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-009">
+      <div class="ref">FA-009 / 教育权益 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>GitHub Student Developer Pack</h3><small>在读学生 · 订阅权益</small>
+      <p>学生开发工具、合作伙伴权益及 Copilot Student 等。须验证当前在读身份；合作权益另有各自的地区规则。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>13 岁以上，真实在读学位或文凭课程；需学校邮箱或在读证明 · 以各合作产品地区为准</p><p>学生验证入口</p>
+        <p>提交真实在读证明；每项权益的有效期和限制单独核查。</p><p>须验证当前在读身份；合作权益另有各自的地区规则。</p></div>
+        <p><a href="https://education.github.com/pack" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://education.github.com/pack" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-010">
+      <div class="ref">FA-010 / 科研资助 <b class="unknown">大陆 · 需要进一步确认</b></div>
+      <h3>Experiment 科研众筹</h3><small>独立可用 · 现金资助</small>
+      <p>竞争性众筹或专项资助，不保证成功。非美国项目需走平台的国际收款流程；先确认中国大陆个人可加入试点并合规收款。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>接受独立研究者；项目需科学性、可行性审核；地区、收款及伦理要求 · 收款资格及地区限制以平台为准</p><p>滚动提交项目；专项有期限</p>
+        <p>阅读 https://experiment.com/guide/create ；准备预算、方法、AI 使用披露；众筹存在费用与失败风险。</p><p>非美国项目需走平台的国际收款流程；先确认中国大陆个人可加入试点并合规收款。</p></div>
+        <p><a href="https://experiment.com/guide/extra" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://experiment.com/faq" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-011">
+      <div class="ref">FA-011 / 科研资助 <b class="unknown">大陆 · 需要进一步确认</b></div>
+      <h3>Experiment Research Challenges</h3><small>独立可用 · 现金资助</small>
+      <p>专题奖金或科研资助。逐个确认挑战仍开放、接受大陆独立申请人及其收款方式。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>可创建项目；具体专项的主题、地区与资质另行规定 · 按专项条款</p><p>按专项截止日期；不可视为始终开放</p>
+        <p>选择匹配课题；逐项核对当前状态、金额、支付和平台费。</p><p>逐个确认挑战仍开放、接受大陆独立申请人及其收款方式。</p></div>
+        <p><a href="https://experiment.com/guide/extra" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://experiment.com/grants" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-012">
+      <div class="ref">FA-012 / 科研资助 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>Experiment Living Thresholds – Oceans</h3><small>独立可用 · 现金资助</small>
+      <p>入选项目最多 $10,000；预算需计入 8% 平台费。本轮已截止；原规则还要求能合法接收美国款项并符合指定付款方式。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>独立研究者、院校实验室、NGO、业余研究者等；不资助营利企业；海洋与沿海生态 · 可从美国合法收款并满足 PayPal 等限制</p><p>本轮已于 2026-10-16 截止</p>
+        <p>核对截止日期、主题和收款条件；优先现有数据研究。</p><p>本轮已截止；原规则还要求能合法接收美国款项并符合指定付款方式。</p></div>
+        <p><a href="https://experiment.com/programs/living-thresholds" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://experiment.com/programs/living-thresholds" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-013">
+      <div class="ref">FA-013 / 科研协作 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>Anthropic Fellows Program</h3><small>独立可用 · 现金资助</small>
+      <p>导师与研究算力；津贴及地区看当前岗位。当前招聘要求人在美国、英国或加拿大，并持当地工作许可；远程也仅限这三国。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>技术能力优先；公告说明不要求博士、既往 ML 经历或论文 · 美国、英国或加拿大；须当地工作许可</p><p>以当前招聘页面为准</p>
+        <p>准备可复现实验、代码和研究陈述；核查当前是否开放。</p><p>当前招聘要求人在美国、英国或加拿大，并持当地工作许可；远程也仅限这三国。</p></div>
+        <p><a href="https://job-boards.greenhouse.io/anthropic/jobs/5183044008" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-014">
+      <div class="ref">FA-014 / 科研协作 <b class="open">大陆 · 符合条件</b></div>
+      <h3>NASA Citizen Science</h3><small>独立可用 · 其他资源</small>
+      <p>参加真实公民科学项目，部分可在线参与。可参与面向公众的开放项目；具体任务的地区、年龄或参与要求以项目页为准。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>无需博士；具体项目可能要求设备、地点或年龄条件 · 许多项目国际开放；具体项目有约束</p><p>项目目录持续更新</p>
+        <p>从 Galaxy Zoo 等在线分类项目开始；遵循项目规则，不保证署名或报酬。</p><p>可参与面向公众的开放项目；具体任务的地区、年龄或参与要求以项目页为准。</p></div>
+        <p><a href="https://science.nasa.gov/citizen-science/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://science.nasa.gov/citizen-science/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-015">
+      <div class="ref">FA-015 / 科研协作 <b class="open">大陆 · 符合条件</b></div>
+      <h3>Zooniverse</h3><small>独立可用 · 其他资源</small>
+      <p>志愿参与真实科研和数据分类。面向公众开放志愿参与；按具体项目说明操作。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>各年龄、背景可参与；具体项目规则适用 · 全球在线</p><p>平台开放；具体项目状态变化</p>
+        <p>选择感兴趣的项目，完成教程，记录个人贡献；署名和报酬非自动获得。</p><p>面向公众开放志愿参与；按具体项目说明操作。</p></div>
+        <p><a href="https://zooniverse.freshdesk.com/support/solutions/articles/44001770570-who-can-participate-" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://www.zooniverse.org/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-016">
+      <div class="ref">FA-016 / AI 工具 <b class="unknown">大陆 · 需要进一步确认</b></div>
+      <h3>Gemini for Science</h3><small>独立可用 · 其他资源</small>
+      <p>文献综合、假设生成和计算探索工具入口。页面汇总多项实验工具，逐个核对账户、地区与发布范围。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>部分实验工具需账户、地区或权限；免费范围待核查 · 以产品条款为准</p><p>官方工具目录</p>
+        <p>从公开论文或非敏感数据开始；核对每个工具可用性与成本。</p><p>页面汇总多项实验工具，逐个核对账户、地区与发布范围。</p></div>
+        <p><a href="https://ai.google/gemini-for-science/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://ai.google/gemini-for-science/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-017">
+      <div class="ref">FA-017 / AI 工具 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>Antigravity Scientific Literature</h3><small>独立可用 · 其他资源</small>
+      <p>Paper Finder、Dataset Curator、Citation Checker 等科研工作流。此工作流依赖 Google Antigravity；其服务地区清单未列中国大陆。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>需可用的 Antigravity 账户及相应功能；不保证免费使用 · 以产品条款为准</p><p>官方公布；使用限制以产品为准</p>
+        <p>安装 Scientific Literature 插件；先用少量开放论文核对提取结果和引用。</p><p>此工作流依赖 Google Antigravity；其服务地区清单未列中国大陆。</p></div>
+        <p><a href="https://antigravity.google/docs/faq?authuser=1" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-018">
+      <div class="ref">FA-018 / 云算力 <b class="unknown">大陆 · 需要进一步确认</b></div>
+      <h3>Google Colab</h3><small>独立可用 · 免费算力</small>
+      <p>免费托管 notebook，有限 GPU/TPU。官方 FAQ 介绍免费层及动态配额；需单独确认大陆账户的服务与 GPU 可用性。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>普通用户；动态配额、闲置终止和使用条款 · 服务可用地区</p><p>免费层；资源不保证</p>
+        <p>先用 CPU 复现实验；不要把免费额度当作持续服务器。</p><p>官方 FAQ 介绍免费层及动态配额；需单独确认大陆账户的服务与 GPU 可用性。</p></div>
+        <p><a href="https://research.google.com/colaboratory/faq.html" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://research.google.com/colaboratory/faq.html" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-019">
+      <div class="ref">FA-019 / 云算力 <b class="unknown">大陆 · 需要进一步确认</b></div>
+      <h3>Kaggle Notebooks</h3><small>独立可用 · 免费算力</small>
+      <p>免费 notebook 和有限 GPU/TPU。需核对大陆账户可用性、验证要求和免费加速器配额。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>账户及平台使用规则；算力有限 · 服务可用地区</p><p>免费层；配额动态变化</p>
+        <p>先用公开数据集，记录 notebook 版本与随机种子。</p><p>需核对大陆账户可用性、验证要求和免费加速器配额。</p></div>
+        <p><a href="https://www.kaggle.com/docs/notebooks" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://www.kaggle.com/docs/notebooks" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-020">
+      <div class="ref">FA-020 / 研究工具 <b class="open">大陆 · 符合条件</b></div>
+      <h3>Jupyter</h3><small>独立可用 · 其他资源</small>
+      <p>开源本地交互式计算与 notebook。开源软件可本地安装运行，无需高校身份。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>可在本地安装；计算设备成本自行承担 · 无机构身份要求</p><p>开源软件</p>
+        <p>安装 JupyterLab，运行代码并记录环境和输出。</p><p>开源软件可本地安装运行，无需高校身份。</p></div>
+        <p><a href="https://jupyter.org/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://jupyter.org/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-021">
+      <div class="ref">FA-021 / 文献检索 <b class="open">大陆 · 符合条件</b></div>
+      <h3>OpenAlex</h3><small>独立可用 · 其他资源</small>
+      <p>开放学术知识图谱及 CC0 数据。公开书目数据可用于独立研究；API 账户和额度按官方规则。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>公开目录；API 配额或费用以当前文档为准 · 无机构身份要求；访问遵循条款</p><p>开放数据</p>
+        <p>用关键词、年份及作者定位文献；不要把引文数当作证据质量。</p><p>公开书目数据可用于独立研究；API 账户和额度按官方规则。</p></div>
+        <p><a href="https://openalex.org/transparency" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://openalex.org/transparency" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-022">
+      <div class="ref">FA-022 / 文献检索 <b class="open">大陆 · 符合条件</b></div>
+      <h3>Crossref REST API</h3><small>独立可用 · 其他资源</small>
+      <p>DOI、书目元数据及更正/撤稿相关信息。公开 REST API 面向公众；遵循使用规范和请求限制。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>公开 API，遵循访问规范；元数据不等于全文授权 · 无机构身份要求</p><p>公开 API</p>
+        <p>用 DOI 校验标题、作者和年份，再回到原文确认主张。</p><p>公开 REST API 面向公众；遵循使用规范和请求限制。</p></div>
+        <p><a href="https://www.production.crossref.org/documentation/retrieve-metadata/rest-api/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://www.production.crossref.org/documentation/retrieve-metadata/rest-api/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-023">
+      <div class="ref">FA-023 / 文献检索 <b class="open">大陆 · 符合条件</b></div>
+      <h3>PubMed</h3><small>独立可用 · 其他资源</small>
+      <p>生物医学文献索引。开放检索书目与摘要；各期刊全文权限另计。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>公开检索；全文可能有权限或付费限制 · 无机构身份要求</p><p>公开检索</p>
+        <p>使用 MeSH 和明确纳入标准；找到开放全文，不绕过付费墙。</p><p>开放检索书目与摘要；各期刊全文权限另计。</p></div>
+        <p><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-024">
+      <div class="ref">FA-024 / 研究工具 <b class="open">大陆 · 符合条件</b></div>
+      <h3>Zotero</h3><small>独立可用 · 其他资源</small>
+      <p>免费开源文献管理及引用工具。开源桌面工具可供个人使用；云同步存储另有免费配额及付费档位。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>本地使用；扩展云存储可能付费 · 无机构身份要求</p><p>免费软件</p>
+        <p>创建项目文献库、去重、标注原文页码并导出 BibTeX。</p><p>开源桌面工具可供个人使用；云同步存储另有免费配额及付费档位。</p></div>
+        <p><a href="https://www.zotero.org/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://www.zotero.org/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-025">
+      <div class="ref">FA-025 / 成果发布 <b class="open">大陆 · 符合条件</b></div>
+      <h3>ORCID</h3><small>独立可用 · 其他资源</small>
+      <p>免费永久研究者标识。个人可注册 ORCID iD；填写真实信息，机构隶属关系按实际情况填写。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>参与研究、学术或创新即可自行注册；不等于学生或机构认证 · 无机构身份要求</p><p>开放注册</p>
+        <p>注册 ORCID iD，真实填写研究成果和隶属关系。</p><p>个人可注册 ORCID iD；填写真实信息，机构隶属关系按实际情况填写。</p></div>
+        <p><a href="https://info.orcid.org/researcher-faq/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://info.orcid.org/researcher-faq/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-026">
+      <div class="ref">FA-026 / 成果发布 <b class="open">大陆 · 符合条件</b></div>
+      <h3>OSF</h3><small>独立可用 · 其他资源</small>
+      <p>开放科研协作、项目管理与注册。可用个人账户建立研究项目；具体功能按项目与账户规则。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>可创建无机构隶属的项目；具体服务条款适用 · 无机构身份要求</p><p>开放平台</p>
+        <p>建项目，先记录研究设计，再公开适合分享的材料。</p><p>可用个人账户建立研究项目；具体功能按项目与账户规则。</p></div>
+        <p><a href="https://help.osf.io/article/342-getting-started-on-the-osf" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://help.osf.io/article/342-getting-started-on-the-osf" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-027">
+      <div class="ref">FA-027 / 成果发布 <b class="open">大陆 · 符合条件</b></div>
+      <h3>Zenodo</h3><small>独立可用 · 其他资源</small>
+      <p>归档研究材料、软件和数据；发布记录可获 DOI。可用个人账户提交符合要求的研究成果；遵守内容、权属与许可政策。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>按存储配额、内容和版权条款；DOI 不是同行评审 · 无机构身份要求；以服务规则为准</p><p>开放归档入口</p>
+        <p>发布代码、报告、数据许可及版本；需要时先预留 DOI。</p><p>可用个人账户提交符合要求的研究成果；遵守内容、权属与许可政策。</p></div>
+        <p><a href="https://help.zenodo.org/docs/deposit/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://help.zenodo.org/docs/deposit/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-028">
+      <div class="ref">FA-028 / 成果发布 <b class="open">大陆 · 符合条件</b></div>
+      <h3>arXiv</h3><small>资格待核 · 其他资源</small>
+      <p>学科预印本传播。无机构邮箱的作者可寻求个人背书；首次投稿或进入新类别时须按官方规定获背书，并接受审核。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>新作者或首次进入部分学科需 endorsement，并通过平台 moderation · 按学科及提交规则</p><p>开放阅读；投稿有条件</p>
+        <p>先检查学科范围及背书要求；不把预印本当成正式同行评审论文。</p><p>无机构邮箱的作者可寻求个人背书；首次投稿或进入新类别时须按官方规定获背书，并接受审核。</p></div>
+        <p><a href="https://info.arxiv.org/help/endorsement.html" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://info.arxiv.org/help/endorsement.html" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-029">
+      <div class="ref">FA-029 / 开放数据 <b class="open">大陆 · 符合条件</b></div>
+      <h3>World Bank Open Data</h3><small>独立可用 · 其他资源</small>
+      <p>全球发展指标及开放数据。公开数据可用于独立研究；遵守具体数据集许可。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>查看各数据集许可；部分微观数据有单独限制 · 全球数据；访问遵循条款</p><p>开放数据目录</p>
+        <p>下载有来源和时间口径的数据；记录缺失值、版本及统计定义。</p><p>公开数据可用于独立研究；遵守具体数据集许可。</p></div>
+        <p><a href="https://data.worldbank.org/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://data.worldbank.org/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-030">
+      <div class="ref">FA-030 / 开放数据 <b class="open">大陆 · 符合条件</b></div>
+      <h3>UCI Machine Learning Repository</h3><small>独立可用 · 其他资源</small>
+      <p>公开机器学习基准数据集（Iris 等）。Iris 数据可公开下载，按该数据集许可使用。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>按各数据集许可；不能假定所有数据均可任意再分发 · 无机构身份要求</p><p>开放数据目录</p>
+        <p>用 Iris 复现第一个可验证的基准实验；保留引用、版本及限制。</p><p>Iris 数据可公开下载，按该数据集许可使用。</p></div>
+        <p><a href="https://archive.ics.uci.edu/dataset/53/iris" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-02">2026-12-02</time></small>
+      <a href="https://archive.ics.uci.edu/dataset/53/iris" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-031">
+      <div class="ref">FA-031 / 科研资助 <b class="unknown">大陆 · 需要进一步确认</b></div>
+      <h3>NLnet 开源研发资助</h3><small>独立可用 · 现金资助</small>
+      <p>首笔通常 €5,000–€50,000，按成本补偿机制支持研发。逐基金核对个人申请、欧洲关联与收款。下轮为 2027-01-03 12:00 CET；遵守生成式 AI 政策。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>个人或组织可申请；仅符合各基金主题的开源研发；严格限制生成式 AI 写申请及项目 · EU 支持的基金要求较强欧洲关联；核对每个基金</p><p>2027-01-03 12:00 CET 截止（当前申请页）</p>
+        <p>阅读 https://nlnet.nl/funding/ 与生成式 AI 政策；自行用真实英文撰写申请；按规定披露辅助使用及日志。</p><p>逐基金核对个人申请、欧洲关联与收款。下轮为 2027-01-03 12:00 CET；遵守生成式 AI 政策。</p></div>
+        <p><a href="https://nlnet.nl/propose/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://nlnet.nl/propose/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-032">
+      <div class="ref">FA-032 / 科研资助 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>BlueDot Rapid Grants</h3><small>独立可用 · 现金资助</small>
+      <p>最高 $20,000；可支持研究时间、工具及计算资源。官方明确不能向中国付款。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>推进 AI 安全或生物安全方向的个人；无须先参加课程；按项目审核 · 官方明确不能向中国、印度、俄罗斯等列明国家付款；申请前查完整清单</p><p>官网接受申请；竞争性，不保证获批</p>
+        <p>提交真实的项目、预算、预期结果；经费按约定用途使用；完成后提交报告。</p><p>官方明确不能向中国付款。</p></div>
+        <p><a href="https://bluedot.org/grants/rapid" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://bluedot.org/grants/rapid" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-033">
+      <div class="ref">FA-033 / 科研资助 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>BlueDot Career Transition Grants</h3><small>独立可用 · 现金资助</small>
+      <p>通常 $20,000–$200,000，支持全职职业转型。官方明确不能向中国付款。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>全职进入 AI 安全等指定方向；不能同时保留全职或兼职岗位 · 同 BlueDot 付款限制：中国、印度等不可付款；核对完整清单</p><p>官网接受申请；竞争性资助</p>
+        <p>说明真实职业背景、学习与研究计划、里程碑及全职投入条件。</p><p>官方明确不能向中国付款。</p></div>
+        <p><a href="https://bluedot.org/grants/career-transition" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://bluedot.org/grants/career-transition" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-034">
+      <div class="ref">FA-034 / 科研资助 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>BlueDot Seed Grants</h3><small>独立可用 · 现金资助</small>
+      <p>$20,000–$200,000；支持新项目或组织最初 6–12 个月。官方明确不能向中国付款。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>具备合理假设和执行能力；AI 安全等指定方向；需资助协议及进展报告 · 同 BlueDot 付款限制；中国等不可付款；核对完整清单</p><p>官网有申请入口；竞争性资助</p>
+        <p>先验证问题和初步成果；按官方表单准备里程碑及预算；非通用创业补贴。</p><p>官方明确不能向中国付款。</p></div>
+        <p><a href="https://bluedot.org/grants/seed" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://bluedot.org/grants/seed" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-035">
+      <div class="ref">FA-035 / 科研资助 <b class="unknown">大陆 · 需要进一步确认</b></div>
+      <h3>Coefficient Giving 技术 AI 安全研究</h3><small>资格待核 · 现金资助</small>
+      <p>研究经费、API 或云算力支出、研究组织建设等；金额按项目。按具体征集确认仍开放、个人或机构资格、地区和拨款方式。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>聚焦降低先进 AI 风险；个人及组织的具体资格、尽调与当前项目规则需核对 · 合法收款、尽调及地区条款需确认</p><p>基金页面说明技术研究申请滚动评审</p>
+        <p>查看当前 Technical AI Safety 入口；准备实际研究设计、已有证据和预算；不沿用历史 RFP 金额作承诺。</p><p>按具体征集确认仍开放、个人或机构资格、地区和拨款方式。</p></div>
+        <p><a href="https://coefficientgiving.org/funds/navigating-transformative-ai/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://coefficientgiving.org/funds/navigating-transformative-ai/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-036">
+      <div class="ref">FA-036 / 科研资助 <b class="limited">大陆 · 存在明确限制</b></div>
+      <h3>Wellcome Discovery Awards</h3><small>科研身份 · 现金资助</small>
+      <p>按研究计划核定资金；官方披露历史平均资助约 £3.5m。主申请人须依托指定地区的合格管理机构；中国大陆不在该范围。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>资深科研人员或其领导团队；健康及相关基础研究；须合格管理机构 · 2026-10-29 起限英国及指定非洲、南亚、东南亚中低收入地区的合格机构；中国大陆不在范围</p><p>全年可申请；竞争性资助</p>
+        <p>先查管理机构及职业阶段资格；需真实机构支持，不是独立个人通用补贴。</p><p>主申请人须依托指定地区的合格管理机构；中国大陆不在该范围。</p></div>
+        <p><a href="https://wellcome.org/research-funding/schemes/wellcome-discovery-awards" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://wellcome.org/research-funding/schemes/wellcome-discovery-awards" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-037">
+      <div class="ref">FA-037 / 云算力 <b class="unknown">大陆 · 需要进一步确认</b></div>
+      <h3>Hugging Face Community GPU Grants</h3><small>独立可用 · 免费算力</small>
+      <p>经审核可获 Space GPU 升级资助；非现金、非无限制服务器。已有可演示的 Space 后可在设置中提交 GPU 资助请求；需核对大陆账户资格，升级须审批。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>已有创新 Space；审核决定；创建及运行某些 Space 可能要求付费方案 · 账户及服务可用地区；费用看当前产品条款</p><p>官方文档提供申请入口；不保证获批</p>
+        <p>先搭建可公开验证的研究 Demo，再到 Space 硬件设置申请社区 GPU 资助；核对计费与休眠设置。</p><p>已有可演示的 Space 后可在设置中提交 GPU 资助请求；需核对大陆账户资格，升级须审批。</p></div>
+        <p><a href="https://huggingface.co/docs/hub/main/en/spaces-gpus" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://huggingface.co/docs/hub/main/en/spaces-gpus" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-038">
+      <div class="ref">FA-038 / 文献检索 <b class="open">大陆 · 符合条件</b></div>
+      <h3>DOAJ 开放获取期刊目录</h3><small>独立可用 · 其他资源</small>
+      <p>免费查找开放获取期刊、文章和无发表费期刊。公开提供开放获取期刊目录；文章使用按各期刊授权。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>公开查询；投稿另有期刊审核，OA 不代表免费发表 · 全球期刊；按网站及期刊条款</p><p>开放检索目录</p>
+        <p>按研究方向、期刊与费用筛选；回到期刊官网核实 APC、审稿政策、许可与真伪。</p><p>公开提供开放获取期刊目录；文章使用按各期刊授权。</p></div>
+        <p><a href="https://doaj.org/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://doaj.org/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-039">
+      <div class="ref">FA-039 / 成果发布 <b class="open">大陆 · 符合条件</b></div>
+      <h3>Harvard Dataverse Repository</h3><small>独立可用 · 其他资源</small>
+      <p>免费研究数据与代码归档、引用和检索。公开仓储面向世界各地研究者；提交及访问按账户和数据条款。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>各学科、哈佛校内外研究者；数据许可、隐私、大小及服务规则适用 · 全球研究者；遵循使用条款</p><p>开放数据归档平台</p>
+        <p>准备元数据、许可、数据字典和复现代码；确认可以合法分享；公开归档不等于同行评审。</p><p>公开仓储面向世界各地研究者；提交及访问按账户和数据条款。</p></div>
+        <p><a href="https://support.dataverse.harvard.edu/" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://support.dataverse.harvard.edu/" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>
+<article class="resource" data-id="FA-040">
+      <div class="ref">FA-040 / 成果发布 <b class="open">大陆 · 符合条件</b></div>
+      <h3>Dryad 数据发布费减免</h3><small>独立可用 · 其他资源</small>
+      <p>无力支付的数据作者可申请费用减免；不保证获批。缺资金的作者可申请发布费减免；须先获批，超过 10 GB 的提交不获减免。</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>任何作者可申请减免；超过 10 GB 的数据不获减免 · 以实际支付、许可及服务条款为准</p><p>官方减免申请表；先申请再提交数据</p>
+        <p>先看数据体积、机构资助与刊物覆盖；如确实缺乏经费，提交费用减免申请并等回复。</p><p>缺资金的作者可申请发布费减免；须先获批，超过 10 GB 的提交不获减免。</p></div>
+        <p><a href="https://datadryad.org/help/requirements/costs" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · 2026-12-03</p>
+      </details>
+      <div><small>核对 <time datetime="2026-12-03">2026-12-03</time></small>
+      <a href="https://datadryad.org/help/requirements/costs" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article></div>
+
 <p class="warning"><span data-en="ORCID, DOIs, preprints and volunteering do not confer academic credentials. This directory offers no accounts, credentials or guarantees of funding.">独立研究可以真实进行。ORCID、DOI、预印本和志愿参与均不构成学历或机构身份证明。本站不提供身份代办、账号买卖或资助保证。</span></p>
 </section>
+<aside id="quick-answer" aria-labelledby="quick-question">
+<h2 id="quick-question"><span data-en="Can an independent researcher in mainland China count on a free Colab GPU?">大陆独立研究者能依靠免费 Colab 获得固定 GPU 吗？</span></h2>
+<p><span data-en="GPU access and usage limits vary. FA-018 lists independent research as a use case. Availability in mainland China remains unconfirmed. The resource was reviewed on 2 Dec 2026 and regional evidence on 3 Dec 2026.">不能保证固定 GPU。Colab 会动态调整资源与用量限制。FA-018 将独立研究列为适用场景，大陆资格仍需进一步确认。资源条目核对于 2026-12-02，地区依据核对于 2026-12-03。</span></p>
+<div class="guide-links"><a href="https://research.google.com/colaboratory/faq.html"><span data-en="Colab FAQ">Colab 官方常见问题</span></a> <a href="data/opportunities.json"><span data-en="Directory data (ZH)">机会数据</span></a> <a href="docs/OPPORTUNITIES.md"><span data-en="Original directory (ZH)">目录原文</span></a> <a href="llms.txt"><span data-en="Reading guide (ZH)">检索说明</span></a> <a href="guide.json"><span data-en="Read-only JSON">机器可读 JSON</span></a></div>
+</aside>
 <section id="funding"><h2><span data-en="Funding a project">科研资助实战</span></h2>
 <p><span data-en="Check scope, eligibility, payment region and deadlines. Distinguish cash grants from compute, subscriptions and fee waivers.">先核对研究方向、资格、收款地区和截止时间，区分现金、算力、订阅与费用减免。</span></p>
 <ul><li><a href="https://nlnet.nl/propose/">NLnet ↗</a> · <span data-en="Open research and development, typically €5,000–€50,000. Check European ties and AI policy.">开源研发，通常为 €5,000–€50,000，按项目核对欧洲关联与 AI 政策。</span></li>

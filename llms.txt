@@ -2,6 +2,20 @@
 
 > 为独立研究者、学生和科研人员整理公开资源。先核对申请资格，再看经费、算力或 API 额度的使用条件。
 
+## 只读检索 · 大陆独立研究者能依靠免费 Colab 获得固定 GPU 吗？
+
+不能保证固定 GPU。Colab 会动态调整资源与用量限制。FA-018 将独立研究列为适用场景，大陆资格仍需进一步确认。资源条目核对于 2026-12-02，地区依据核对于 2026-12-03。
+
+- [机器可读使用说明](https://aipmandy.github.io/FreeAcademia/guide.json) · [打开示例](https://aipmandy.github.io/FreeAcademia/?q=FA-018&benefit_type=%E5%85%8D%E8%B4%B9%E7%AE%97%E5%8A%9B#radar) · [读取示例依据](https://aipmandy.github.io/FreeAcademia/data/opportunities.json)
+- 输入示例 `{"q": "FA-018", "benefit_type": "免费算力"}`。q 表示关键词或 FA 编号。audience 表示申请者身份。category 表示研究类别。cn_eligibility 表示大陆资格。benefit_type 表示资源性质。各筛选值与 JSON 原文相同，省略即不限。
+- 匹配 `[].id == FA-018`。示例结果 `{"id": "FA-018", "title": "Google Colab", "benefit_type": "免费算力", "cn_eligibility": "需要进一步确认", "checked": "2026-12-02", "cn_checked": "2026-12-03"}`。
+- 先只保留 FA 编号，撤销相互冲突的条件。 独立可用不代表大陆资格已确认。缺少结论时向项目方核实。 直接读完整目录、JSON 或 CSV。
+- 查看条目的 url 和 cn_source 两项原始依据。仅可用 CPU 时先复现实验，不把免费运行时用于长期托管。
+- 机会总量按目录计算。每条资源的 checked 与 cn_checked 独立记录，不推断实际获批。
+- 依据　[Colab 官方常见问题](https://research.google.com/colaboratory/faq.html) · [机会数据](https://aipmandy.github.io/FreeAcademia/data/opportunities.json) · [目录原文](https://aipmandy.github.io/FreeAcademia/docs/OPPORTUNITIES.md)
+
+只读取公开页面和静态资料即可，无需登录、上传文件或提交申请。示例输入用于筛选或复算，不存在提交接口。
+
 ## 怎样筛选
 
 - [机会目录](https://aipmandy.github.io/FreeAcademia/) 可按身份、类别、中国大陆资格和资源性质组合筛选。筛选后可复制链接或导出当前结果为 CSV。

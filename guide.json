@@ -1,0 +1,111 @@
+{
+  "question": "大陆独立研究者能依靠免费 Colab 获得固定 GPU 吗？",
+  "answer": "不能保证固定 GPU。Colab 会动态调整资源与用量限制。FA-018 将独立研究列为适用场景，大陆资格仍需进一步确认。资源条目核对于 2026-12-02，地区依据核对于 2026-12-03。",
+  "english": {
+    "question": "Can an independent researcher in mainland China count on a free Colab GPU?",
+    "answer": "GPU access and usage limits vary. FA-018 lists independent research as a use case. Availability in mainland China remains unconfirmed. The resource was reviewed on 2 Dec 2026 and regional evidence on 3 Dec 2026."
+  },
+  "sources": [
+    {
+      "title": "Colab 官方常见问题",
+      "url": "https://research.google.com/colaboratory/faq.html"
+    },
+    {
+      "title": "机会数据",
+      "url": "https://aipmandy.github.io/FreeAcademia/data/opportunities.json"
+    },
+    {
+      "title": "目录原文",
+      "url": "https://aipmandy.github.io/FreeAcademia/docs/OPPORTUNITIES.md"
+    }
+  ],
+  "inputs": {
+    "q": "关键词或 FA 编号",
+    "audience": "申请者身份",
+    "category": "研究类别",
+    "cn_eligibility": "大陆资格",
+    "benefit_type": "资源性质。各筛选值与 JSON 原文相同，省略即不限。"
+  },
+  "outputs": [
+    "title",
+    "audience",
+    "value",
+    "status",
+    "cn_eligibility",
+    "cn_source",
+    "cn_checked",
+    "url",
+    "checked",
+    "action"
+  ],
+  "example": {
+    "input": {
+      "q": "FA-018",
+      "benefit_type": "免费算力"
+    },
+    "path": "?q=FA-018&benefit_type=%E5%85%8D%E8%B4%B9%E7%AE%97%E5%8A%9B#radar",
+    "file": "data/opportunities.json",
+    "selector": "[].id == FA-018",
+    "expected": {
+      "id": "FA-018",
+      "title": "Google Colab",
+      "benefit_type": "免费算力",
+      "cn_eligibility": "需要进一步确认",
+      "checked": "2026-12-02",
+      "cn_checked": "2026-12-03"
+    },
+    "fileUrl": "https://aipmandy.github.io/FreeAcademia/data/opportunities.json"
+  },
+  "errors": {
+    "empty": "先只保留 FA 编号，撤销相互冲突的条件。",
+    "unknown": "独立可用不代表大陆资格已确认。缺少结论时向项目方核实。",
+    "no_script": "直接读完整目录、JSON 或 CSV。"
+  },
+  "next": "查看条目的 url 和 cn_source 两项原始依据。仅可用 CPU 时先复现实验，不把免费运行时用于长期托管。",
+  "origin": "机会总量按目录计算。每条资源的 checked 与 cn_checked 独立记录，不推断实际获批。",
+  "product": "FreeAcademia",
+  "home": "https://aipmandy.github.io/FreeAcademia/",
+  "help": "https://aipmandy.github.io/FreeAcademia/llms.txt",
+  "exampleUrl": "https://aipmandy.github.io/FreeAcademia/?q=FA-018&benefit_type=%E5%85%8D%E8%B4%B9%E7%AE%97%E5%8A%9B#radar",
+  "access": {
+    "method": "GET",
+    "type": "public static files",
+    "login": false,
+    "writes": false,
+    "language": "zh-CN",
+    "scope": "仅查询公开信息，不获取账号权益或操作外部服务。"
+  },
+  "checkedOn": "2026-12-29",
+  "choices": {
+    "audience": [
+      "在读学生",
+      "独立可用",
+      "科研身份",
+      "资格待核"
+    ],
+    "category": [
+      "AI 工具",
+      "AI 权益",
+      "云算力",
+      "开放数据",
+      "成果发布",
+      "教育权益",
+      "文献检索",
+      "研究工具",
+      "科研协作",
+      "科研资助"
+    ],
+    "benefit_type": [
+      "API 额度",
+      "免费算力",
+      "其他资源",
+      "现金资助",
+      "订阅权益"
+    ],
+    "cn_eligibility": [
+      "存在明确限制",
+      "符合条件",
+      "需要进一步确认"
+    ]
+  }
+}

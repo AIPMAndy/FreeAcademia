@@ -121,15 +121,28 @@ h2{font-size:30px}footer{padding:24px 0}footer .connect{margin-top:18px}
   .shortcuts b{display:block}
 }
 </style>
+<link rel="describedby" type="application/json" href="guide.json" title="只读检索说明 · Read-only guide">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPageElement","@id":"https://aipmandy.github.io/FreeAcademia/#quick-answer","url":"https://aipmandy.github.io/FreeAcademia/#quick-answer","name":"大陆独立研究者能依靠免费 Colab 获得固定 GPU 吗？","text":"不能保证固定 GPU。Colab 会动态调整资源与用量限制。FA-018 将独立研究列为适用场景，大陆资格仍需进一步确认。资源条目核对于 2026-12-02，地区依据核对于 2026-12-03。","inLanguage":"zh-CN","citation":["https://research.google.com/colaboratory/faq.html","https://aipmandy.github.io/FreeAcademia/data/opportunities.json","https://aipmandy.github.io/FreeAcademia/docs/OPPORTUNITIES.md"]}</script>
+<style>
+#quick-answer{color:#17352b;background:#e8f3ec;border-left:4px solid #055846;margin:28px 0;padding:20px clamp(16px,2.5vw,28px);text-align:left;scroll-margin-top:18px;overflow-wrap:anywhere;min-width:0}
+#quick-answer h2{color:#17352b;font-size:clamp(19px,1.55vw,23px);line-height:1.38;letter-spacing:-.025em;margin:0 0 8px;font-weight:700}
+#quick-answer p{font-size:16px;line-height:1.7;margin:0;max-width:78ch;color:#17352b}
+#quick-answer .guide-links{display:flex;gap:0 22px;flex-wrap:wrap;padding-top:8px}
+#quick-answer a{font-size:14px;line-height:1.4;font-weight:600;display:inline-flex;align-items:center;min-height:44px;color:#055846;text-decoration:underline;text-underline-offset:.22em}
+#quick-answer a:focus-visible{outline:3px solid #055846;outline-offset:3px}
+@media (scripting:none){#language,button[data-copy]{display:none}}
+</style>
+<style>@media (scripting:none){#radar>div:has(#query),#radar .shortcuts,#radar .bar button{display:none}}</style>
 </head>
 <body>
 <a class="skip" href="#query"><span data-en="Skip to search">跳到检索</span></a>
 <header class="wrap" id="top"><a class="logo" href="#top"><i aria-hidden="true">∴</i>FreeAcademia</a><nav><a href="#radar"><span data-en="Directory">机会目录</span></a><a href="#funding"><span data-en="Funding">经费申请</span></a><a href="#roadmap"><span data-en="Roadmap">科研路线</span></a><a href="#cases"><span data-en="Examples">实战案例</span></a></nav><button type="button" class="language" id="language" aria-label="EN · Switch to English" lang="en">EN</button></header>
 <main class="wrap">
 <div class="banner"><div><div class="index">RESEARCH INDEX &nbsp; / &nbsp; @@DATE@@</div>
-<h1><span data-en="Research grants &amp; open tools">科研资助与开放资源</span></h1><p><b id="total"></b> <span data-en="listings, including">条机会与工具，</span> <b id="open"></b> <span data-en="for independent researchers.">条面向独立研究者。</span></p></div>
+<h1><span data-en="Research grants &amp; open tools">科研资助与开放资源</span></h1><p><b id="total">@@TOTAL@@</b> <span data-en="listings, including">条机会与工具，</span> <b id="open">@@OPEN@@</b> <span data-en="for independent researchers.">条面向独立研究者。</span></p></div>
 <svg viewBox="0 0 457 180" fill="none" stroke-width="1.7" aria-hidden="true"><path d="M2 132 Q75 195,147 85 T295 83 T455 96" stroke="#6bc2a7"/><path d="M2 129 Q75 189,147 88 T295 81 T455 98" stroke="#1a7059"/><path d="M2 126 Q75 183,147 91 T295 79 T455 100" stroke="#1a7059"/><path d="M2 123 Q75 177,147 94 T295 77 T455 102" stroke="#1a7059"/><path d="M2 120 Q75 171,147 97 T295 75 T455 104" stroke="#6bc2a7"/><path d="M2 117 Q75 165,147 100 T295 73 T455 106" stroke="#1a7059"/><path d="M2 114 Q75 159,147 103 T295 71 T455 108" stroke="#1a7059"/><path d="M2 111 Q75 153,147 106 T295 69 T455 110" stroke="#1a7059"/><path d="M2 108 Q75 147,147 109 T295 67 T455 112" stroke="#6bc2a7"/><path d="M2 105 Q75 141,147 112 T295 65 T455 114" stroke="#1a7059"/><path d="M2 102 Q75 135,147 115 T295 63 T455 116" stroke="#1a7059"/><path d="M2 99 Q75 129,147 118 T295 61 T455 118" stroke="#1a7059"/><path d="M2 96 Q75 123,147 121 T295 59 T455 120" stroke="#6bc2a7"/><path d="M2 93 Q75 117,147 124 T295 57 T455 122" stroke="#1a7059"/><path d="M2 90 Q75 111,147 127 T295 55 T455 124" stroke="#1a7059"/><path d="M2 87 Q75 105,147 130 T295 53 T455 126" stroke="#1a7059"/><circle cx="185" cy="53" r="8" fill="#ec733f"/><path d="M185 63v98M185 53h240" stroke="#778c80" stroke-dasharray="3 4"/></svg></div>
 <section id="radar">
+<noscript><p>下方列出完整目录。用浏览器的页内查找搜索编号、名称或关键词。下载 <a href="data/opportunities.csv">CSV 表格</a> 或阅读 <a href="docs/OPPORTUNITIES.md">Markdown 目录</a>。</p></noscript>
 <div class="filter">
 <label class="search"><span><span data-en="Search">搜索机会</span></span><input id="query" type="search" placeholder="名称、GPU、资助…" data-placeholder="Name, GPU, grant…"></label>
 <label><span><span data-en="Affiliation">身份</span></span><select id="audience"><option value="" data-en="Any">所有身份</option></select></label>
@@ -138,11 +151,16 @@ h2{font-size:30px}footer{padding:24px 0}footer .connect{margin-top:18px}
 <label><span><span data-en="Benefit">资源性质</span></span><select id="benefit-type"><option value="" data-en="Any">所有性质</option></select></label></div>
 <div class="shortcuts"><button data-pick="符合条件"><span data-en="Mainland access">大陆独立可用</span> <b></b></button><button data-pick="现金资助"><span data-en="Grants">现金资助</span> <b></b></button><button data-pick="免费算力"><span data-en="Compute">免费算力</span> <b></b></button>
 <details><summary><span data-en="How we assess eligibility">资格怎么判断？</span></summary><p><span data-en="This check assumes an individual in mainland China without an academic affiliation. Region, payment, affiliation and closing dates may restrict access. Verify the program rules before applying.">@@CN_SCOPE@@ @@CN_RESTRICTIONS@@</span></p></details></div>
-<div class="bar"><h2 id="results" role="status"></h2><button id="reset"><span data-en="Reset">重置</span></button><button class="share" type="button" data-copy="link"><span data-en="Copy link">复制链接</span></button><button id="export"><span data-en="CSV (Chinese)">导出当前 CSV</span> ↓</button></div>
-<div id="cards"></div>
-<noscript>请开启 JavaScript 使用筛选，或直接查看 <a href="data/opportunities.csv">CSV 数据</a> / <a href="docs/OPPORTUNITIES.md">机会目录</a>。</noscript>
+<div class="bar"><h2 id="results" role="status">@@COUNT@@</h2><button id="reset"><span data-en="Reset">重置</span></button><button class="share" type="button" data-copy="link"><span data-en="Copy link">复制链接</span></button><button id="export"><span data-en="CSV (Chinese)">导出当前 CSV</span> ↓</button></div>
+<div id="cards">@@LIST@@</div>
+
 <p class="warning"><span data-en="ORCID, DOIs, preprints and volunteering do not confer academic credentials. This directory offers no accounts, credentials or guarantees of funding.">独立研究可以真实进行。ORCID、DOI、预印本和志愿参与均不构成学历或机构身份证明。本站不提供身份代办、账号买卖或资助保证。</span></p>
 </section>
+<aside id="quick-answer" aria-labelledby="quick-question">
+<h2 id="quick-question"><span data-en="Can an independent researcher in mainland China count on a free Colab GPU?">大陆独立研究者能依靠免费 Colab 获得固定 GPU 吗？</span></h2>
+<p><span data-en="GPU access and usage limits vary. FA-018 lists independent research as a use case. Availability in mainland China remains unconfirmed. The resource was reviewed on 2 Dec 2026 and regional evidence on 3 Dec 2026.">不能保证固定 GPU。Colab 会动态调整资源与用量限制。FA-018 将独立研究列为适用场景，大陆资格仍需进一步确认。资源条目核对于 2026-12-02，地区依据核对于 2026-12-03。</span></p>
+<div class="guide-links"><a href="https://research.google.com/colaboratory/faq.html"><span data-en="Colab FAQ">Colab 官方常见问题</span></a> <a href="data/opportunities.json"><span data-en="Directory data (ZH)">机会数据</span></a> <a href="docs/OPPORTUNITIES.md"><span data-en="Original directory (ZH)">目录原文</span></a> <a href="llms.txt"><span data-en="Reading guide (ZH)">检索说明</span></a> <a href="guide.json"><span data-en="Read-only JSON">机器可读 JSON</span></a></div>
+</aside>
 <section id="funding"><h2><span data-en="Funding a project">科研资助实战</span></h2>
 <p><span data-en="Check scope, eligibility, payment region and deadlines. Distinguish cash grants from compute, subscriptions and fee waivers.">先核对研究方向、资格、收款地区和截止时间，区分现金、算力、订阅与费用减免。</span></p>
 <ul><li><a href="https://nlnet.nl/propose/">NLnet ↗</a> · <span data-en="Open research and development, typically €5,000–€50,000. Check European ties and AI policy.">开源研发，通常为 €5,000–€50,000，按项目核对欧洲关联与 AI 政策。</span></li>

@@ -1,5 +1,6 @@
 """Build the web directory and exports from the canonical JSON dataset."""
 import csv
+from html import escape
 import json
 from pathlib import Path
 
@@ -47,6 +48,26 @@ def script_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 
 
+def static_cards(rows):
+    parts = []
+    for row in rows:
+        r = {key: escape(value) for key, value in row.items()}
+        badge = {'符合条件':'open', '存在明确限制':'limited', '需要进一步确认':'unknown'}[row['cn_eligibility']]
+        parts.append(f"""<article class="resource" data-id="{r['id']}">
+      <div class="ref">{r['id']} / {r['category']} <b class="{badge}">大陆 · {r['cn_eligibility']}</b></div>
+      <h3>{r['title']}</h3><small>{r['audience']} · {r['benefit_type']}</small>
+      <p>{r['value']}。{r['cn_reason']}</p>
+      <details><summary>申请步骤与资格依据</summary>
+        <div lang="zh-CN"><p>{r['eligibility']} · {r['region']}</p><p>{r['status']}</p>
+        <p>{r['action']}</p><p>{r['cn_reason']}</p></div>
+        <p><a href="{r['cn_source']}" target="_blank" rel="noopener noreferrer">大陆资格依据</a> · {r['cn_checked']}</p>
+      </details>
+      <div><small>核对 <time datetime="{r['checked']}">{r['checked']}</time></small>
+      <a href="{r['url']}" target="_blank" rel="noopener noreferrer">官方来源 / 申请入口 ↗</a></div>
+    </article>""")
+    return '\n'.join(parts)
+
+
 def build():
     data = json.loads((ROOT / 'data/opportunities.json').read_text(encoding='utf-8'))
     assert data and len(data) == len({x['id'] for x in data})
@@ -54,6 +75,10 @@ def build():
     template = (ROOT / 'tools/site.template.html').read_text(encoding='utf-8')
     values = {
         '@@DATA@@': script_json(data),
+        '@@TOTAL@@': str(len(data)),
+        '@@OPEN@@': str(sum(x['audience'] == '独立可用' for x in data)),
+        '@@COUNT@@': f'显示 {len(data)} / {len(data)}',
+        '@@LIST@@': static_cards(data),
         '@@COLS@@': script_json(COLS),
         '@@CN_STATUSES@@': script_json(CN_STATUSES),
         '@@BENEFIT_TYPES@@': script_json(BENEFIT_TYPES),
