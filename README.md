@@ -62,4 +62,4 @@ AI 降低文献梳理、编码、数据分析和部分计算实验的执行成�
 
 ## 作者与联系
 
-AI 酋长 Andy / 星觉科技 · 微信 `AIPMAndy` · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · [咨询与服务](https://metaver.vip/services)。服务不包含保证科研资助、身份认证或论文发表。
+AI酋长Andy / 星觉科技 · 微信 `AIPMAndy` · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · [咨询与服务](https://metaver.vip/services)。服务不包含保证科研资助、身份认证或论文发表。
