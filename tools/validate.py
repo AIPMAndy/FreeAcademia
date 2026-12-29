@@ -37,7 +37,7 @@ print(f"Records: {len(data)} | Independent route: {sum(x['audience'] == '独立�
 canonical = 'https://aipmandy.github.io/FreeAcademia/'
 assert html.count('<link rel="canonical" href="'+canonical+'">') == 1
 ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',html,re.S)[1])
-assert ld['@type']=='WebSite' and ld['url']==canonical and ld['creator']['name']=='AI 酋长 Andy'
+assert ld['@type']=='WebSite' and ld['url']==canonical and ld['creator']['name']=='AI酋长Andy'
 assert 'Sitemap: '+canonical+'sitemap.xml' in (ROOT/'robots.txt').read_text()
 assert [e.text for e in ET.parse(ROOT/'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]==[canonical]
 assert all(x in html for x in ('AIPMAndy','https://metaver.vip/','https://www.a6no1.cn/','https://metaver.vip/services'))

@@ -53,7 +53,7 @@ def main():
 
 资助、额度、订阅、付款资格与期限均以各官方项目为准；目录分类不是获批、现金收入或可收款承诺。教学实验是公开数据复现练习，不是客户案例或论文发表证明。
 
-作者：AI 酋长 Andy / 星觉科技 · 微信 AIPMAndy
+作者：AI酋长Andy / 星觉科技 · 微信 AIPMAndy
 
 [在线筛选目录]({SITE}) · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · [咨询与服务](https://metaver.vip/services)
 
@@ -73,7 +73,7 @@ def main():
     html = subprocess.run(
         ["pandoc", "--from=gfm+autolink_bare_uris", "--to=html5", "--standalone",
          "--toc", "--toc-depth=1", "--metadata=title:FreeAcademia · 科研实战手册",
-         "--metadata=lang:zh-CN", "--metadata=author:AI 酋长 Andy / 星觉科技"],
+         "--metadata=lang:zh-CN", "--metadata=author:AI酋长Andy / 星觉科技"],
         input=markdown, text=True, capture_output=True, check=True,
     ).stdout
     # No network resources are required by the source. Fail closed on unexpected fetch.
